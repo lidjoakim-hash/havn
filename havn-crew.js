@@ -570,10 +570,15 @@
       li(lang() === "no" ? "Direktemeldinger i Havn Crew" : "Direct messages in Havn Crew") + "</ul>" +
       '<div style="margin-top:18px">' + (P.plus
         ? '<p style="margin:0;font-weight:600">' + esc(T("have")) + "</p>"
-        : '<button class="btn btn-primary" type="button" data-act="plus-notify" style="width:100%">' +
-        esc(T("notify")) + '</button><p class="plus-note">' + esc(T("plusSoon")) + "</p>") +
+        : billingOn()
+          ? '<button class="btn btn-primary" type="button" data-act="plus-buy" style="width:100%">' +
+            esc(T("upgrade")) + "</button>"
+          : '<button class="btn btn-primary" type="button" data-act="plus-notify" style="width:100%">' +
+            esc(T("notify")) + '</button><p class="plus-note">' + esc(T("plusSoon")) + "</p>") +
       "</div></div></div>";
   }
+  /* Billing stays hidden until config.js sets plusBilling: true (after the Stripe keys and webhook are in place). */
+  function billingOn() { return !!(window.HAVN_CONFIG && window.HAVN_CONFIG.plusBilling); }
   function li(s) { return "<li>" + esc(s) + "</li>"; }
 
   /* -- events ------------------------------------------------------ */
@@ -666,6 +671,15 @@
         if (!d.ok) { toast(d.error === "plus" ? T("dmPlus") : (r.error ? r.error.message : "—")); return; }
         ta2.value = ""; toast(T("saved2"));
       });
+      return;
+    }
+    if (act === "plus-buy") {
+      if (!signedIn()) { window.havn.signIn("plus"); return; }
+      el.disabled = true;
+      sb().functions.invoke("havn-plus-checkout", { body: { period: P.bill } }).then(function (r) {
+        if (r.error || !r.data || !r.data.url) { el.disabled = false; toast(lang() === "no" ? "Betalingen kunne ikke åpnes. Prøv igjen om litt." : "Checkout couldn't open. Try again shortly."); return; }
+        location.assign(r.data.url);
+      }).catch(function () { el.disabled = false; });
       return;
     }
     if (act === "plus-notify") {
