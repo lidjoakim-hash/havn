@@ -385,7 +385,7 @@ const indexBody = `<h1>Alle ledige jobber på Havn</h1><p class="meta">${live.le
 <h2>Populære søk</h2>${linkList(popular)}
 <h2>Etter by</h2><div class="links">${cities.map(([c, js]) => `<div><a href="${SITE}/by/${slug(c)}/">${esc(c)}</a> (${js.length})</div>`).join("")}</div>
 <h2>Nyeste jobber</h2><ul class="jobs">${live.slice().sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0)).slice(0, 100).map((j) => jobRow(j)).join("")}</ul>`;
-await put(`/jobs/`, page({ title: "Alle ledige jobber | Havn", description: `${live.length} ledige stillinger i Norge. Gratis å bla i.`, canonical: `${SITE}/jobs/`, body: indexBody }));
+await put(`/jobs/`, page({ title: "Ledige jobber i Norge – nyeste stillinger | Havn", description: `${live.length} ledige stillinger i Norge, oppdatert flere ganger om dagen. Lønn vises når den er oppgitt. Gratis for jobbsøkere.`, canonical: `${SITE}/jobs/`, body: indexBody }));
 
 const intl = all.filter((j) => j.status === "active" && (j.expiresAt || 0) > now && j.country === "Norway" && intlJob(j)).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0)).slice(0, 400);
 // English city pages: jobs in each city that suit people from abroad
