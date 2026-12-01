@@ -24,8 +24,12 @@
     const out=[];const size=1000;
     // Havn's own jobs: ids first (fast), then their data by id; filtering the full jobs table with data can time out
     if(col==="jobs"&&window.HAVN_OWN_ONLY){
+      /* cache Havn's own jobs in the browser for 6h so each visit does not re-download them (cuts Supabase egress) */
+      const CK="havn_own_jobs_v1",TTL=6*3600*1000;
+      try{const c=JSON.parse(localStorage.getItem(CK)||"null");if(c&&Date.now()-c.t<TTL&&Array.isArray(c.rows)){const docs=c.rows.map(r=>docSnap(r.id,r.data));return {docs,size:docs.length,empty:!docs.length,docChanges:()=>[],metadata:{fromCache:true,hasPendingWrites:false}}}}catch(_){}
       const {data:ids,error:e1}=await sb.from(T).select("id").eq("collection","jobs").not("id","like","nav-%").not("id","like","jobtech-%").not("id","like","ats-%").not("id","like","remoteok-%").not("id","like","jobicy-%").not("id","like","arbeitnow-%").limit(2000);if(e1)throw err(e1);
       for(let i=0;i<ids.length;i+=80){const {data,error}=await sb.from(T).select("id,data").eq("collection","jobs").in("id",ids.slice(i,i+80).map(r=>r.id));if(error)throw err(error);out.push(...data)}
+      try{localStorage.setItem(CK,JSON.stringify({t:Date.now(),rows:out}))}catch(_){}
       const docs=out.map(r=>docSnap(r.id,r.data));return {docs,size:docs.length,empty:!docs.length,docChanges:()=>[],metadata:{fromCache:false,hasPendingWrites:false}};
     }
     for(let from=0;;from+=size){
@@ -53,9 +57,9 @@
     const {col,id}=split(path);
     return {id,path,
       get:()=>fetchDoc(col,id),
-      set:async data=>{const {error}=await sb.from(T).upsert({collection:col,id,data,updated_at:new Date().toISOString()},{onConflict:"collection,id"});if(error)throw err(error);notify(col,true)},
-      update:async data=>{const cur=await fetchDoc(col,id);if(!cur.exists)throw {code:"invalid_argument",message:"Document does not exist"};const {error}=await sb.from(T).update({data:deepMerge(cur.data(),data),updated_at:new Date().toISOString()}).eq("collection",col).eq("id",id);if(error)throw err(error);notify(col,true)},
-      delete:async()=>{const {error}=await sb.from(T).delete().eq("collection",col).eq("id",id);if(error)throw err(error);notify(col,true)},
+      set:async data=>{const {error}=await sb.from(T).upsert({collection:col,id,data,updated_at:new Date().toISOString()},{onConflict:"collection,id"});if(error)throw err(error);try{localStorage.removeItem("havn_own_jobs_v1")}catch(_){}notify(col,true)},
+      update:async data=>{const cur=await fetchDoc(col,id);if(!cur.exists)throw {code:"invalid_argument",message:"Document does not exist"};const {error}=await sb.from(T).update({data:deepMerge(cur.data(),data),updated_at:new Date().toISOString()}).eq("collection",col).eq("id",id);if(error)throw err(error);try{localStorage.removeItem("havn_own_jobs_v1")}catch(_){}notify(col,true)},
+      delete:async()=>{const {error}=await sb.from(T).delete().eq("collection",col).eq("id",id);if(error)throw err(error);try{localStorage.removeItem("havn_own_jobs_v1")}catch(_){}notify(col,true)},
       onSnapshot:(next,onErr)=>subscribe(col,()=>fetchDoc(col,id).then(next,e=>onErr&&onErr(e))),
       collection:sub=>colRef(path+"/"+sub)
     };
