@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@c9bdf075274cbadaab91e0ecbc4ee667dd72731f",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@94e25a16787348fe19ed4f84439c25f486ec9f1f",
  "days": [
+  {
+   "date": "2026-12-02",
+   "theme": "remote",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Fjernjobber du kan ta hjemmefra 🌿\n\n• Commercial Account Executive – Zscaler\n• Software Engineering Manager, Billing & Integrations – Sanity\n• Enterprise Sales Executive – UiPath\n\n5 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#remotejobs #remotework #workfromhome #europejobs #havn",
+      "en": "Remote jobs you can do from home 🌿\n\n• Commercial Account Executive – Zscaler\n• Software Engineering Manager, Billing & Integrations – Sanity\n• Enterprise Sales Executive – UiPath\n\n5 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#remotejobs #remotework #workfromhome #europejobs #havn"
+     },
+     "lang": "en"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Fjernjobber du kan ta hjemmefra 🌿 5 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #remotejobs #remotework #workfromhome #europejobs #havn",
+      "en": "Remote jobs you can do from home 🌿 5 open jobs right now. See them all and apply directly with the employer – link in bio. #remotejobs #remotework #workfromhome #europejobs #havn"
+     },
+     "lang": "en",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "theme": "stavanger",
@@ -307,36 +337,6 @@
      "captions": {
       "no": "Nye jobber i Bergen 🌿 242 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
       "en": "New jobs in Bergen 🌿 242 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
-     },
-     "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-15",
-   "theme": "bergen",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Nye jobber i Bergen 🌿\n\n• Salg- og servicemedarbeider SATS Wergeland – SATS (ca. 470–570k kr/år (estimat, ikke bekreftet))\n• Vil du være med å skape fremtidens eldreomsorg i Bergen? – Kalfaret sykehjem (ca. 540–650k kr/år (estimat, ikke bekreftet))\n• Rådgjevar (jurist) - helse og omsorg – Statsforvaltaren i Vestland (ca. 710–860k kr/år (estimat, ikke bekreftet))\n\n174 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
-      "en": "New jobs in Bergen 🌿\n\n• Salg- og servicemedarbeider SATS Wergeland – SATS (ca. 470–570k kr/yr (estimate, not confirmed))\n• Vil du være med å skape fremtidens eldreomsorg i Bergen? – Kalfaret sykehjem (ca. 540–650k kr/yr (estimate, not confirmed))\n• Rådgjevar (jurist) - helse og omsorg – Statsforvaltaren i Vestland (ca. 710–860k kr/yr (estimate, not confirmed))\n\n174 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
-     },
-     "lang": "no"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Nye jobber i Bergen 🌿 174 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
-      "en": "New jobs in Bergen 🌿 174 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
      },
      "lang": "no",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
