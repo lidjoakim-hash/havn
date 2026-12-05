@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@0e44bd42b3d6689774359d2317a644c49e6c08f3",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@79a801ebeac89b78970edaf90a5ca4073f347cc9",
  "days": [
+  {
+   "date": "2026-12-05",
+   "theme": "noexp",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Jobber du kan søke uten mye erfaring 🌿\n\n• Vi trenger renholdere på Skedsmo – Totality Facility Services AS (247 kr/t)\n• Deltidsmedarbeider - Laboratoriet – Direktoratet for medisinske pro… (76 000 kr/mnd)\n• Dame i 30 årene søker etter fleksible assistenter! – Mio BPA (236 kr/t)\n• Salgskonsulent – Vil du tjene over 30.000kr/mnd som student? – Meisel AS (30 000 kr/mnd)\n• Servitør / medarbeider på Røa – 260 kr per time + helgetill… – Japonise As (260 kr/t)\n\n1288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+      "en": "Jobs for getting started 🌿\n\n• Vi trenger renholdere på Skedsmo – Totality Facility Services AS (247 kr/h)\n• Deltidsmedarbeider - Laboratoriet – Direktoratet for medisinske pro… (76 000 kr/mo)\n• Dame i 30 årene søker etter fleksible assistenter! – Mio BPA (236 kr/h)\n• Salgskonsulent – Vil du tjene over 30.000kr/mnd som student? – Meisel AS (30 000 kr/mo)\n• Servitør / medarbeider på Røa – 260 kr per time + helgetill… – Japonise As (260 kr/h)\n\n1288 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Jobber du kan søke uten mye erfaring 🌿 1288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+      "en": "Jobs for getting started 🌿 1288 open jobs right now. See them all and apply directly with the employer – link in bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "theme": "oslo",
@@ -286,36 +316,6 @@
      "captions": {
       "no": "Fjernjobber du kan ta hjemmefra 🌿 5 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #remotejobs #remotework #workfromhome #europejobs #havn",
       "en": "Remote jobs you can do from home 🌿 5 open jobs right now. See them all and apply directly with the employer – link in bio. #remotejobs #remotework #workfromhome #europejobs #havn"
-     },
-     "lang": "en",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "theme": "intl",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Jobber i Norge – norsk ikke påkrevd 🌿\n\n• Rafting guides for class 5+ whitwater – Dagali Rafting As (28 000 kr/mnd)\n• Welders – NH Bemanning AS (300–310 kr/t)\n• Experienced Carpenter Wanted – Industri Rekruttering As (300 kr/t)\n• Postdoctoral Research Fellow in Economics – University of Oslo (750 000–800 000 kr/år)\n• Skilled Sheet Metal Workers – Bergen – Career Growth Possib… – Skuteviken Personell AS (315–355 kr/t)\n\n368 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#jobsinnorway #workinnorway #jobbinorge #havn",
-      "en": "Jobs in Norway – no Norwegian needed 🌿\n\n• Rafting guides for class 5+ whitwater – Dagali Rafting As (28 000 kr/mo)\n• Welders – NH Bemanning AS (300–310 kr/h)\n• Experienced Carpenter Wanted – Industri Rekruttering As (300 kr/h)\n• Postdoctoral Research Fellow in Economics – University of Oslo (750 000–800 000 kr/yr)\n• Skilled Sheet Metal Workers – Bergen – Career Growth Possib… – Skuteviken Personell AS (315–355 kr/h)\n\n368 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#jobsinnorway #workinnorway #jobbinorge #havn"
-     },
-     "lang": "en"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Jobber i Norge – norsk ikke påkrevd 🌿 368 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #jobsinnorway #workinnorway #jobbinorge #havn",
-      "en": "Jobs in Norway – no Norwegian needed 🌿 368 open jobs right now. See them all and apply directly with the employer – link in bio. #jobsinnorway #workinnorway #jobbinorge #havn"
      },
      "lang": "en",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
