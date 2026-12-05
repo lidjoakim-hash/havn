@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "theme": "bergen",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Nye jobber i Bergen 🌿\n\n• D&W Supervisor - Day – Erithy\n• ph.d. – Rus- og avhengigheitsklinikken…\n• Assistent/ Fagarbeidar – Drift/teknisk divisjon/ Hospita…\n• Vil du jobbe med synsrehabilitering? – Enhet for vurdering og rehabili…\n• Høyskolelektor i psykologi – Høyskolen Kristiania – Ernst G…\n\n274 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
+        "en": "New jobs in Bergen 🌿\n\n• D&W Supervisor - Day – Erithy\n• ph.d. – Rus- og avhengigheitsklinikken…\n• Assistent/ Fagarbeidar – Drift/teknisk divisjon/ Hospita…\n• Vil du jobbe med synsrehabilitering? – Enhet for vurdering og rehabili…\n• Høyskolelektor i psykologi – Høyskolen Kristiania – Ernst G…\n\n274 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Nye jobber i Bergen 🌿 274 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
+        "en": "New jobs in Bergen 🌿 274 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}
