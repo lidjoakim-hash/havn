@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@79a801ebeac89b78970edaf90a5ca4073f347cc9",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@6efe36a23ce5b4c1b9cb1a05b1ca9e9e58da2bc5",
  "days": [
+  {
+   "date": "2026-12-06",
+   "theme": "bergen",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Nye jobber i Bergen 🌿\n\n• Medarbeider (16–19 år) til ungdomsredaksjon i BAKOM! – BAKOM, Vestnorsk Filmsenter As (200 kr/t)\n• Vil du tjene godt, utvikle deg, og bli med på vårt vekst ev… – ABMARKETING AS (56 000 kr/mnd)\n• Vi søker en engasjert assistent til skolen vår. – Bjørgvin Montessoriskole\n• Avdelingsleder til Bergen Storsenter – Digg\n• Kafemedarbeidere søkes til Byhyggen på Galleriet – Pasali Matgleder AS (avdeling B…\n\n275 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
+      "en": "New jobs in Bergen 🌿\n\n• Medarbeider (16–19 år) til ungdomsredaksjon i BAKOM! – BAKOM, Vestnorsk Filmsenter As (200 kr/h)\n• Vil du tjene godt, utvikle deg, og bli med på vårt vekst ev… – ABMARKETING AS (56 000 kr/mo)\n• Vi søker en engasjert assistent til skolen vår. – Bjørgvin Montessoriskole\n• Avdelingsleder til Bergen Storsenter – Digg\n• Kafemedarbeidere søkes til Byhyggen på Galleriet – Pasali Matgleder AS (avdeling B…\n\n275 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Nye jobber i Bergen 🌿 275 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
+      "en": "New jobs in Bergen 🌿 275 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "theme": "noexp",
@@ -288,36 +318,6 @@
       "en": "Jobs that show the pay 🌿 300 open jobs right now. See them all and apply directly with the employer – link in bio. #lønn #ledigstilling #jobb #norge #havn"
      },
      "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "theme": "remote",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Fjernjobber du kan ta hjemmefra 🌿\n\n• Commercial Account Executive – Zscaler\n• Software Engineering Manager, Billing & Integrations – Sanity\n• Enterprise Sales Executive – UiPath\n\n5 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#remotejobs #remotework #workfromhome #europejobs #havn",
-      "en": "Remote jobs you can do from home 🌿\n\n• Commercial Account Executive – Zscaler\n• Software Engineering Manager, Billing & Integrations – Sanity\n• Enterprise Sales Executive – UiPath\n\n5 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#remotejobs #remotework #workfromhome #europejobs #havn"
-     },
-     "lang": "en"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Fjernjobber du kan ta hjemmefra 🌿 5 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #remotejobs #remotework #workfromhome #europejobs #havn",
-      "en": "Remote jobs you can do from home 🌿 5 open jobs right now. See them all and apply directly with the employer – link in bio. #remotejobs #remotework #workfromhome #europejobs #havn"
-     },
-     "lang": "en",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
     }
    ]
