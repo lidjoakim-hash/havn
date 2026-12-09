@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@f8f0bde9233acedd40e2815f342c58c83a606478",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@b056ecd40908043b8effe6b7b4d917b4ff957735",
  "days": [
+  {
+   "date": "2026-12-09",
+   "theme": "remote",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Fjernjobber du kan ta hjemmefra 🌿\n\n• Strategic Account Executive, Defence - Nordics & Baltics – Axon\n• Global Head of Quality & Regulatory Affairs Oral Health – Orkla\n• Commercial Account Executive – Zscaler\n• Software Engineering Manager, Billing & Integrations – Sanity\n\n6 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#remotejobs #remotework #workfromhome #europejobs #havn",
+      "en": "Remote jobs you can do from home 🌿\n\n• Strategic Account Executive, Defence - Nordics & Baltics – Axon\n• Global Head of Quality & Regulatory Affairs Oral Health – Orkla\n• Commercial Account Executive – Zscaler\n• Software Engineering Manager, Billing & Integrations – Sanity\n\n6 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#remotejobs #remotework #workfromhome #europejobs #havn"
+     },
+     "lang": "en"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Fjernjobber du kan ta hjemmefra 🌿 6 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #remotejobs #remotework #workfromhome #europejobs #havn",
+      "en": "Remote jobs you can do from home 🌿 6 open jobs right now. See them all and apply directly with the employer – link in bio. #remotejobs #remotework #workfromhome #europejobs #havn"
+     },
+     "lang": "en",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "theme": "intl",
@@ -307,36 +337,6 @@
      "captions": {
       "no": "Nye jobber i Bergen 🌿 274 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
       "en": "New jobs in Bergen 🌿 274 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
-     },
-     "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "theme": "noexp",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Jobber du kan søke uten mye erfaring 🌿\n\n• Brukerstyrt personlig assistent (BPA) – MIO BPA AS AVD BPA (236 kr/t)\n• Hyggelig dame på Bømlo søker tilkallingsvikarer – Mio BPA (236 kr/t)\n• Tilkallingsvikar barnehage – Radiohuset barnehage, Oslo komm… (516 250–571 000 kr/år)\n• Tilkallings renhold vikar - mulighet for fast jobb. – Follo Renhold Og Flyttebyrå As (245 kr/t)\n• Vi søker tilkallingsvikar til Vår Bakeri! – Lacerta As\n\n1246 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn",
-      "en": "Jobs for getting started 🌿\n\n• Brukerstyrt personlig assistent (BPA) – MIO BPA AS AVD BPA (236 kr/h)\n• Hyggelig dame på Bømlo søker tilkallingsvikarer – Mio BPA (236 kr/h)\n• Tilkallingsvikar barnehage – Radiohuset barnehage, Oslo komm… (516 250–571 000 kr/yr)\n• Tilkallings renhold vikar - mulighet for fast jobb. – Follo Renhold Og Flyttebyrå As (245 kr/h)\n• Vi søker tilkallingsvikar til Vår Bakeri! – Lacerta As\n\n1246 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn"
-     },
-     "lang": "no"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Jobber du kan søke uten mye erfaring 🌿 1246 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn",
-      "en": "Jobs for getting started 🌿 1246 open jobs right now. See them all and apply directly with the employer – link in bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn"
      },
      "lang": "no",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
