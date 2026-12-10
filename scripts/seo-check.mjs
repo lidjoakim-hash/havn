@@ -40,7 +40,7 @@ for (const d of PAGE_DIRS) {
   files.push(...list);
 }
 
-const issues = { noTitle: [], longTitle: [], noDesc: [], longDesc: [], canon: [], canonMismatch: [], thin: [], noindexInSitemap: [], nonNorway: [], noBrand: [] };
+const issues = { noTitle: [], longTitle: [], noDesc: [], longDesc: [], canon: [], canonMismatch: [], thin: [], noindexInSitemap: [], nonNorway: [], noBrand: [], payPromise: [] };
 const titles = new Map();
 const pages = new Set();
 let checked = 0;
@@ -65,6 +65,8 @@ for (const f of files) {
   if (canons.length !== 1) issues.canon.push(`${url} (${canons.length} canonicals)`);
   else if (canons[0] !== url) issues.canonMismatch.push(`${url} -> ${canons[0]}`);
   if (/\/ro\/|lucru-in-norvegia/i.test(html)) issues.nonNorway.push(`${url} (Romanian link)`);
+  // Havn never promises or guesses pay: pay is shown only when the employer states it (decision 24 Nov).
+  if (/pay (is )?shown on (every|all)|pay on every job(?! posted)|lønn (vises )?på (alle|hver) jobb|estimated (pay|salary)|estimert lønn/i.test(html.replace(/<script[\s\S]*?<\/script>/gi, ""))) issues.payPromise.push(url);
   if (!isJob && /international jobs|all countries/i.test(html.replace(/<script[\s\S]*?<\/script>/gi, ""))) issues.nonNorway.push(`${url} ("international"/"all countries" wording)`);
   if (/\/by\/|\/jobs-in\/|\/en\/jobs-in\//.test(url) && !/\/by\/$/.test(url)) {
     const n = Number((html.match(/"numberOfItems":(\d+)/) || [])[1] ?? NaN);
@@ -84,10 +86,17 @@ const smMissingPage = smNonJob.filter((u) => {
 });
 const pageNotInSitemap = [...pages].filter((u) => !u.includes("/job/") && !smUrls.has(u) && !u.endsWith("/blog/"));
 
+const readJson = async (f) => { try { return JSON.parse(await readFile(path.join(ROOT, f), "utf8")); } catch { return null; } };
+const health = await readJson("health.json"), pointer = await readJson("data/pointer.json");
+const readings = `## Weekly readings for the tracker (no sign-in)
+- Live jobs on board: ${health?.liveJobs ?? "n/a"} (index: ${pointer?.count ?? "n/a"}, new in 24h: ${pointer?.new24h ?? "n/a"}, index updated ${pointer?.updated ?? "n/a"})
+- Static pages checked: ${checked}; non-job sitemap URLs: ${smNonJob.length}
+`;
+
 const sec = (title, list, max = 15) =>
   list.length === 0 ? `- ${title}: none\n` : `- ${title}: **${list.length}**\n${list.slice(0, max).map((x) => `  - ${x}`).join("\n")}${list.length > max ? `\n  - …and ${list.length - max} more` : ""}\n`;
 
-const blocking = issues.noTitle.length + issues.canon.length + issues.canonMismatch.length + issues.nonNorway.length + smMissingPage.length;
+const blocking = issues.noTitle.length + issues.canon.length + issues.canonMismatch.length + issues.nonNorway.length + issues.payPromise.length + smMissingPage.length;
 const md = `# Havn SEO health check, ${today}
 
 Checked ${checked} pages (job pages sampled at ${JOB_SAMPLE}), ${smNonJob.length} non-job sitemap URLs. Nothing was changed.
@@ -95,9 +104,10 @@ Checked ${checked} pages (job pages sampled at ${JOB_SAMPLE}), ${smNonJob.length
 **Verdict: ${blocking === 0 ? "no blocking problems" : `${blocking} blocking problem(s), fix first`}**
 
 ## Blocking
-${sec("Pages without title", issues.noTitle)}${sec("Pages with 0 or 2+ canonicals", issues.canon)}${sec("Canonical differs from the page URL", issues.canonMismatch)}${sec("Romanian / international leftovers", issues.nonNorway)}${sec("Sitemap URLs with no page", smMissingPage)}
+${sec("Pages without title", issues.noTitle)}${sec("Pages with 0 or 2+ canonicals", issues.canon)}${sec("Canonical differs from the page URL", issues.canonMismatch)}${sec("Romanian / international leftovers", issues.nonNorway)}${sec("Sitemap URLs with no page", smMissingPage)}${sec("Pages promising pay on every job or showing estimated pay", issues.payPromise)}
 ## Improve
 ${sec("Titles over 65 characters", issues.longTitle)}${sec("Descriptions over 170 characters", issues.longDesc)}${sec("Pages without description", issues.noDesc)}${sec("Category/city pages without \"Havn\" in the title", issues.noBrand)}${sec("City/category pages with fewer than 3 jobs (thin)", issues.thin)}${sec("Duplicate titles", dupTitles.map(([t, u]) => `"${t}" on ${u.length} pages, e.g. ${u[0]}`))}${sec("Pages not in the sitemap", pageNotInSitemap)}
+${readings}
 ## Needs a sign-in (not checked here)
 Search Console clicks, impressions, indexed pages and queries. Once Joakim is signed in to Search Console, add them to this report.
 `;

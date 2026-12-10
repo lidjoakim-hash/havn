@@ -130,6 +130,7 @@ const UI = {
 // Keep every page title at 30-60 characters and every meta description at 120-160, so search results show them whole.
 function fitTitle(t, lang = "nb") {
   t = String(t).replace(/\s+/g, " ").trim();
+  if (t.length > 60 && / \| Havn$/.test(t)) t = t.replace(" – ledige jobber i ", " i ").replace(" for foreigners – no Norwegian needed", " – no Norwegian needed");
   if (t.length > 60) t = t.replace(/ \| Havn$/, "");
   if (t.length > 60) { const cut = t.slice(0, 60); const i = Math.max(cut.lastIndexOf(" – "), cut.lastIndexOf(" - "), cut.lastIndexOf(", "), cut.lastIndexOf(" ")); t = cut.slice(0, i > 30 ? i : 60).replace(/[ ,–-]+$/, ""); }
   if (t.length < 30 && !/Havn$/.test(t)) t += " | Havn";
@@ -396,7 +397,7 @@ for (const [city, js] of intlCities) {
   const top = topCats(js).map(([c, n]) => `${c.toLowerCase()} (${n})`).join(", ");
   const intro = `${js.length} open jobs in ${city}, Norway, that suit people from abroad: the ad is in English, or Norwegian isn't required.${top ? ` Most are in ${top}.` : ""} ${payLine(js, "en")} Pay is shown when the employer states it. We never guess. Apply directly with the employer.`.replace(/\s+/g, " ").trim();
   const sec = `<p><a class="btn" href="${SITE}/?intl=1">Search and filter these jobs in Havn</a></p><h2>Other cities</h2>${linkList(intlCities.filter(([c]) => c !== city).slice(0, 12).map(([c, cj]) => [`Jobs in ${c}`, `/en/jobs-in/${slug(c)}/`, cj.length]))}<p class="meta"><a href="${SITE}${GUIDE.en.path}">Moving to Norway for work: the short guide</a></p>`;
-  await put(`/en/jobs-in/${slug(city)}/`, landing({ title: `Jobs in ${city} for foreigners – no Norwegian needed`, h1: `Jobs in ${city} for foreigners`, desc: `${js.length} jobs in ${city}, Norway, open to international applicants: English-language ads and jobs where Norwegian isn't required. Pay shown on every job.`, intro, path: `/en/jobs-in/${slug(city)}/`, jobs: js, lang: "en", crumbs: [["Work in Norway", GUIDE.en.path]], sections: sec }));
+  await put(`/en/jobs-in/${slug(city)}/`, landing({ title: `Jobs in ${city} – no Norwegian needed`, h1: `Jobs in ${city} for foreigners`, desc: `${js.length} jobs in ${city}${/^norway$/i.test(city) ? "" : ", Norway"}, open to international applicants: English-language ads and jobs where Norwegian isn't required. Pay shown when the employer states it.`, intro, path: `/en/jobs-in/${slug(city)}/`, jobs: js, lang: "en", crumbs: [["Work in Norway", GUIDE.en.path]], sections: sec }));
   urls.push(`${SITE}/en/jobs-in/${slug(city)}/`);
 }
 console.log(`English city pages: ${intlCities.length}`);
