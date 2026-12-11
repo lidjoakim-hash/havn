@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@cd7b00b65baf8eb2d4016972b52be81ac784ce89",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@66b02ec3c4e9d02b9b8d457b9ecd51c1c302a40a",
  "days": [
+  {
+   "date": "2026-12-11",
+   "theme": "oslo",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Nye jobber i Oslo 🌿\n\n• Prosjektcontroller – Team controllere, Oslo kommune,… (571 000–702 200 kr/år)\n• Butikkmedarbeider 55% stilling – Seksjon kommersiell (516 950–547 000 kr/år)\n• Fast medlem og varamedlemmer i steriliseringsnemnda – Statsforvalteren i Østfold, Bus… (598 kr/t)\n• Saksbehandlere til UNEs saksavdeling – Utlendingsnemnda (UNE) (610 000–830 000 kr/år)\n• Vil du være rettsfullmektig i Trygderetten? – TRYGDERETTEN (601 651 kr/år)\n\n1255 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn",
+      "en": "New jobs in Oslo 🌿\n\n• Prosjektcontroller – Team controllere, Oslo kommune,… (571 000–702 200 kr/yr)\n• Butikkmedarbeider 55% stilling – Seksjon kommersiell (516 950–547 000 kr/yr)\n• Fast medlem og varamedlemmer i steriliseringsnemnda – Statsforvalteren i Østfold, Bus… (598 kr/h)\n• Saksbehandlere til UNEs saksavdeling – Utlendingsnemnda (UNE) (610 000–830 000 kr/yr)\n• Vil du være rettsfullmektig i Trygderetten? – TRYGDERETTEN (601 651 kr/yr)\n\n1255 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Nye jobber i Oslo 🌿 1255 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
+      "en": "New jobs in Oslo 🌿 1255 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "theme": "pay",
@@ -289,57 +319,6 @@
      },
      "lang": "en",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "theme": "stavanger",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Nye jobber i Stavanger-regionen 🌿\n\n• Vil du tjene godt, utvikle deg, og bli med på vårt vekst ev… – ABMARKETING AS (56 000 kr/mnd)\n• Miljøterapeut, vaken nattevakt - 70,3% fast stilling – Bufetat (540 000–690 000 kr/år)\n• Forsker i elektrokjemisk batteridegradering – Universitetet i Stavanger (740 000–920 000 kr/år)\n• Trygge og omsorgsfulle BPA assistenter søkes til kvinne i T… – Mio BPA (236 kr/t)\n• Tømrere søkes! – TBE Bemanning AS (280 kr/t)\n\n260 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#stavanger #sandnes #rogaland #ledigstilling #jobb #havn",
-      "en": "New jobs around Stavanger 🌿\n\n• Vil du tjene godt, utvikle deg, og bli med på vårt vekst ev… – ABMARKETING AS (56 000 kr/mo)\n• Miljøterapeut, vaken nattevakt - 70,3% fast stilling – Bufetat (540 000–690 000 kr/yr)\n• Forsker i elektrokjemisk batteridegradering – Universitetet i Stavanger (740 000–920 000 kr/yr)\n• Trygge og omsorgsfulle BPA assistenter søkes til kvinne i T… – Mio BPA (236 kr/h)\n• Tømrere søkes! – TBE Bemanning AS (280 kr/h)\n\n260 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#stavanger #sandnes #rogaland #ledigstilling #jobb #havn"
-     },
-     "lang": "no"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Nye jobber i Stavanger-regionen 🌿 260 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #stavanger #sandnes #rogaland #ledigstilling #jobb #havn",
-      "en": "New jobs around Stavanger 🌿 260 open jobs right now. See them all and apply directly with the employer – link in bio. #stavanger #sandnes #rogaland #ledigstilling #jobb #havn"
-     },
-     "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    },
-    {
-     "type": "linkedin",
-     "label": "LinkedIn post (employers)",
-     "time": "Monday 08:00",
-     "file": "linkedin.jpg",
-     "lang": "en",
-     "captions": {
-      "en": "Hiring in Norway this week: 1 326 new jobs from 1 012 companies.\n\nOnly 3% of ads say what the job pays. Candidates skip ads without pay – and the ones that show it get better-matched applicants.\n\nOn Havn, standard job posts are free, and the first 25 companies get a Featured post free for 30 days. Reply here or DM me.\n\nhttps://havncareerhub.com\n#recruiting #hiring #norway #jobs",
-      "no": "Ansettelser i Norge denne uken: 1 326 nye stillinger fra 1 012 bedrifter.\n\nBare 3 % av annonsene oppgir lønn. Annonser med lønn får søkere som passer bedre.\n\nPå Havn er vanlige stillingsannonser gratis, og de 25 første bedriftene får en fremhevet annonse gratis i 30 dager. Send meg en melding.\n\nhttps://havncareerhub.com\n#rekruttering #jobb #norge"
-     }
-    },
-    {
-     "type": "newsletter",
-     "label": "Weekly email newsletter",
-     "time": "Monday 07:30",
-     "file": "newsletter.html",
-     "lang": "no",
-     "captions": {
-      "no": "Emne: 1 326 nye jobber denne uken – ukens utvalg fra Havn"
-     }
     }
    ]
   }
