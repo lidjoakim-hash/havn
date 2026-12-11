@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-05",
+  "theme": "noexp",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Jobber du kan søke uten mye erfaring 🌿\n\n• Vi trenger renholdere på Skedsmo – Totality Facility Services AS (247 kr/t)\n• Deltidsmedarbeider - Laboratoriet – Direktoratet for medisinske pro… (76 000 kr/mnd)\n• Dame i 30 årene søker etter fleksible assistenter! – Mio BPA (236 kr/t)\n• Salgskonsulent – Vil du tjene over 30.000kr/mnd som student? – Meisel AS (30 000 kr/mnd)\n• Servitør / medarbeider på Røa – 260 kr per time + helgetill… – Japonise As (260 kr/t)\n\n1288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+        "en": "Jobs for getting started 🌿\n\n• Vi trenger renholdere på Skedsmo – Totality Facility Services AS (247 kr/h)\n• Deltidsmedarbeider - Laboratoriet – Direktoratet for medisinske pro… (76 000 kr/mo)\n• Dame i 30 årene søker etter fleksible assistenter! – Mio BPA (236 kr/h)\n• Salgskonsulent – Vil du tjene over 30.000kr/mnd som student? – Meisel AS (30 000 kr/mo)\n• Servitør / medarbeider på Røa – 260 kr per time + helgetill… – Japonise As (260 kr/h)\n\n1288 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Jobber du kan søke uten mye erfaring 🌿 1288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+        "en": "Jobs for getting started 🌿 1288 open jobs right now. See them all and apply directly with the employer – link in bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}

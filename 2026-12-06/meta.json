@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "theme": "bergen",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Nye jobber i Bergen 🌿\n\n• Medarbeider (16–19 år) til ungdomsredaksjon i BAKOM! – BAKOM, Vestnorsk Filmsenter As (200 kr/t)\n• Vil du tjene godt, utvikle deg, og bli med på vårt vekst ev… – ABMARKETING AS (56 000 kr/mnd)\n• Vi søker en engasjert assistent til skolen vår. – Bjørgvin Montessoriskole\n• Avdelingsleder til Bergen Storsenter – Digg\n• Kafemedarbeidere søkes til Byhyggen på Galleriet – Pasali Matgleder AS (avdeling B…\n\n275 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
+        "en": "New jobs in Bergen 🌿\n\n• Medarbeider (16–19 år) til ungdomsredaksjon i BAKOM! – BAKOM, Vestnorsk Filmsenter As (200 kr/h)\n• Vil du tjene godt, utvikle deg, og bli med på vårt vekst ev… – ABMARKETING AS (56 000 kr/mo)\n• Vi søker en engasjert assistent til skolen vår. – Bjørgvin Montessoriskole\n• Avdelingsleder til Bergen Storsenter – Digg\n• Kafemedarbeidere søkes til Byhyggen på Galleriet – Pasali Matgleder AS (avdeling B…\n\n275 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Nye jobber i Bergen 🌿 275 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
+        "en": "New jobs in Bergen 🌿 275 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}

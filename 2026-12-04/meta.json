@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "theme": "oslo",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Nye jobber i Oslo 🌿\n\n• Servitør / medarbeider på Røa – 260 kr per time + helgetill… – Japonise As (260 kr/t)\n• Miljøterapeut – Lillomarka bosenter, Oslo kommu… (599 100–726 900 kr/år)\n• Sykepleier - 100% stilling – Enhet hjemmetjenesten, seksjon… (606 200–752 700 kr/år)\n• Arkivfaglig førstekonsulent/ seniorkonsulent – Nasjonalarkivet (500 000–570 000 kr/år)\n• Ergoterapeut 1 – HM - Dagaktivitet for personer… (740 600 kr/år)\n\n1091 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn",
+        "en": "New jobs in Oslo 🌿\n\n• Servitør / medarbeider på Røa – 260 kr per time + helgetill… – Japonise As (260 kr/h)\n• Miljøterapeut – Lillomarka bosenter, Oslo kommu… (599 100–726 900 kr/yr)\n• Sykepleier - 100% stilling – Enhet hjemmetjenesten, seksjon… (606 200–752 700 kr/yr)\n• Arkivfaglig førstekonsulent/ seniorkonsulent – Nasjonalarkivet (500 000–570 000 kr/yr)\n• Ergoterapeut 1 – HM - Dagaktivitet for personer… (740 600 kr/yr)\n\n1091 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Nye jobber i Oslo 🌿 1091 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
+        "en": "New jobs in Oslo 🌿 1091 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}

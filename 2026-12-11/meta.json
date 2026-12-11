@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "theme": "oslo",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Nye jobber i Oslo 🌿\n\n• Prosjektcontroller – Team controllere, Oslo kommune,… (571 000–702 200 kr/år)\n• Butikkmedarbeider 55% stilling – Seksjon kommersiell (516 950–547 000 kr/år)\n• Fast medlem og varamedlemmer i steriliseringsnemnda – Statsforvalteren i Østfold, Bus… (598 kr/t)\n• Saksbehandlere til UNEs saksavdeling – Utlendingsnemnda (UNE) (610 000–830 000 kr/år)\n• Vil du være rettsfullmektig i Trygderetten? – TRYGDERETTEN (601 651 kr/år)\n\n1255 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn",
+        "en": "New jobs in Oslo 🌿\n\n• Prosjektcontroller – Team controllere, Oslo kommune,… (571 000–702 200 kr/yr)\n• Butikkmedarbeider 55% stilling – Seksjon kommersiell (516 950–547 000 kr/yr)\n• Fast medlem og varamedlemmer i steriliseringsnemnda – Statsforvalteren i Østfold, Bus… (598 kr/h)\n• Saksbehandlere til UNEs saksavdeling – Utlendingsnemnda (UNE) (610 000–830 000 kr/yr)\n• Vil du være rettsfullmektig i Trygderetten? – TRYGDERETTEN (601 651 kr/yr)\n\n1255 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Nye jobber i Oslo 🌿 1255 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
+        "en": "New jobs in Oslo 🌿 1255 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}
