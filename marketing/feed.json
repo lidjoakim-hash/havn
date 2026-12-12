@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@66b02ec3c4e9d02b9b8d457b9ecd51c1c302a40a",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@07da1f5ac0face84d199364c071ceceec006e10f",
  "days": [
+  {
+   "date": "2026-12-12",
+   "theme": "noexp",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Jobber du kan søke uten mye erfaring 🌿\n\n• Servicemedarbeidere innen renhold – Stavanger og Bryne – Cares AS (247–261 kr/t)\n• Blikkenslagere til Stavanger 2027 – ALL10 AS (290 kr/t)\n• Tilkallingsvikarer - Dreis arbeidstilbud – Enhet for habilitering - Arbeid… (418 600–515 800 kr/år)\n• Butikkmedarbeider 55% stilling – Seksjon kommersiell (516 950–547 000 kr/år)\n• Voksen kvinne søker BPA assistenter! – Medvind Assistanse AS (236 kr/t)\n\n1256 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+      "en": "Jobs for getting started 🌿\n\n• Servicemedarbeidere innen renhold – Stavanger og Bryne – Cares AS (247–261 kr/h)\n• Blikkenslagere til Stavanger 2027 – ALL10 AS (290 kr/h)\n• Tilkallingsvikarer - Dreis arbeidstilbud – Enhet for habilitering - Arbeid… (418 600–515 800 kr/yr)\n• Butikkmedarbeider 55% stilling – Seksjon kommersiell (516 950–547 000 kr/yr)\n• Voksen kvinne søker BPA assistenter! – Medvind Assistanse AS (236 kr/h)\n\n1256 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Jobber du kan søke uten mye erfaring 🌿 1256 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+      "en": "Jobs for getting started 🌿 1256 open jobs right now. See them all and apply directly with the employer – link in bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "theme": "oslo",
@@ -288,36 +318,6 @@
       "en": "Jobs that show the pay 🌿 235 open jobs right now. See them all and apply directly with the employer – link in bio. #lønn #ledigstilling #jobb #norge #havn"
      },
      "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "theme": "remote",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Fjernjobber du kan ta hjemmefra 🌿\n\n• Commercial Account Executive – Zscaler\n• Software Engineering Manager, Billing & Integrations – Sanity\n• Enterprise Sales Executive – UiPath\n\n5 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#remotejobs #remotework #workfromhome #europejobs #havn",
-      "en": "Remote jobs you can do from home 🌿\n\n• Commercial Account Executive – Zscaler\n• Software Engineering Manager, Billing & Integrations – Sanity\n• Enterprise Sales Executive – UiPath\n\n5 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#remotejobs #remotework #workfromhome #europejobs #havn"
-     },
-     "lang": "en"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Fjernjobber du kan ta hjemmefra 🌿 5 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #remotejobs #remotework #workfromhome #europejobs #havn",
-      "en": "Remote jobs you can do from home 🌿 5 open jobs right now. See them all and apply directly with the employer – link in bio. #remotejobs #remotework #workfromhome #europejobs #havn"
-     },
-     "lang": "en",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
     }
    ]
