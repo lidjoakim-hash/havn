@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@07da1f5ac0face84d199364c071ceceec006e10f",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@debd4d236a4008348613b408166aa1e2ba34313a",
  "days": [
+  {
+   "date": "2026-12-13",
+   "theme": "bergen",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Nye jobber i Bergen 🌿\n\n• Salgskonsulent – feltsalg i Bergen – Sky Rekruttering As (45 000 kr/mnd)\n• Har du lyst å bygge karriere, og tjene veldig godt samtidig? – ABMARKETING AS (42 000 kr/mnd)\n• Vil du være navet som får avdelingen til å lykkes? – Maritime Kapasiteter, Forsvarsm… (650 000–810 000 kr/år)\n• Søker Maskinfører / Håndmann – Fibercore As\n• Vikariat barnehagemedarbeider – Norlandia Sølvberget\n\n288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
+      "en": "New jobs in Bergen 🌿\n\n• Salgskonsulent – feltsalg i Bergen – Sky Rekruttering As (45 000 kr/mo)\n• Har du lyst å bygge karriere, og tjene veldig godt samtidig? – ABMARKETING AS (42 000 kr/mo)\n• Vil du være navet som får avdelingen til å lykkes? – Maritime Kapasiteter, Forsvarsm… (650 000–810 000 kr/yr)\n• Søker Maskinfører / Håndmann – Fibercore As\n• Vikariat barnehagemedarbeider – Norlandia Sølvberget\n\n288 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Nye jobber i Bergen 🌿 288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
+      "en": "New jobs in Bergen 🌿 288 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-12",
    "theme": "noexp",
@@ -286,36 +316,6 @@
      "captions": {
       "no": "Nye jobber i Oslo 🌿 1091 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
       "en": "New jobs in Oslo 🌿 1091 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
-     },
-     "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "theme": "pay",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Jobber der lønnen står i annonsen 🌿\n\n• Salgskonsulent – Vil du tjene over 50.000kr/mnd? – Meisel AS (50 000 kr/mnd)\n• Rådgiver/seniorrådgiver - jurist sosialtjenesteområdet – Statsforvalteren i Rogaland (620 000–750 000 kr/år)\n• Klar for et prosjekt i Florø fra Januar til Mai ? – Anonym arbeidsgiver (400–405 kr/t)\n• Plumber / Rørlegger – NH Bemanning AS (310 kr/t)\n• Rådgiver i Elevtjenesten – 100 % vikariat – Thor Heyerdahl videregående sko… (600 000–720 000 kr/år)\n\n235 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#lønn #ledigstilling #jobb #norge #havn",
-      "en": "Jobs that show the pay 🌿\n\n• Salgskonsulent – Vil du tjene over 50.000kr/mnd? – Meisel AS (50 000 kr/mo)\n• Rådgiver/seniorrådgiver - jurist sosialtjenesteområdet – Statsforvalteren i Rogaland (620 000–750 000 kr/yr)\n• Klar for et prosjekt i Florø fra Januar til Mai ? – Anonym arbeidsgiver (400–405 kr/h)\n• Plumber / Rørlegger – NH Bemanning AS (310 kr/h)\n• Rådgiver i Elevtjenesten – 100 % vikariat – Thor Heyerdahl videregående sko… (600 000–720 000 kr/yr)\n\n235 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#lønn #ledigstilling #jobb #norge #havn"
-     },
-     "lang": "no"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Jobber der lønnen står i annonsen 🌿 235 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #lønn #ledigstilling #jobb #norge #havn",
-      "en": "Jobs that show the pay 🌿 235 open jobs right now. See them all and apply directly with the employer – link in bio. #lønn #ledigstilling #jobb #norge #havn"
      },
      "lang": "no",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
