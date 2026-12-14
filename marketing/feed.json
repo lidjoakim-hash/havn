@@ -1,6 +1,57 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@debd4d236a4008348613b408166aa1e2ba34313a",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@638dd5c4266f21508e73b60b061cc1fa44e0130b",
  "days": [
+  {
+   "date": "2026-12-14",
+   "theme": "stavanger",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Nye jobber i Stavanger-regionen 🌿\n\n• Servicemedarbeidere innen renhold – Stavanger og Bryne – Cares AS (247–261 kr/t)\n• Blikkenslagere til Stavanger 2027 – ALL10 AS (290 kr/t)\n• Kopier - Har du lyst å bygge karriere, og tjene veldig godt… – ABMARKETING AS (42 000 kr/mnd)\n• Ingeniør i elkraftteknikk – Universitetet i Stavanger (600 000–780 000 kr/år)\n• Rådgiver velferd og sosiale tjenester – Helse og velferd, Stavanger kom…\n\n324 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#stavanger #sandnes #rogaland #ledigstilling #jobb #havn",
+      "en": "New jobs around Stavanger 🌿\n\n• Servicemedarbeidere innen renhold – Stavanger og Bryne – Cares AS (247–261 kr/h)\n• Blikkenslagere til Stavanger 2027 – ALL10 AS (290 kr/h)\n• Kopier - Har du lyst å bygge karriere, og tjene veldig godt… – ABMARKETING AS (42 000 kr/mo)\n• Ingeniør i elkraftteknikk – Universitetet i Stavanger (600 000–780 000 kr/yr)\n• Rådgiver velferd og sosiale tjenester – Helse og velferd, Stavanger kom…\n\n324 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#stavanger #sandnes #rogaland #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Nye jobber i Stavanger-regionen 🌿 324 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #stavanger #sandnes #rogaland #ledigstilling #jobb #havn",
+      "en": "New jobs around Stavanger 🌿 324 open jobs right now. See them all and apply directly with the employer – link in bio. #stavanger #sandnes #rogaland #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    },
+    {
+     "type": "linkedin",
+     "label": "LinkedIn post (employers)",
+     "time": "Monday 08:00",
+     "file": "linkedin.jpg",
+     "lang": "en",
+     "captions": {
+      "en": "Hiring in Norway this week: 2 123 new jobs from 1 537 companies.\n\nOnly 4% of ads say what the job pays. Candidates skip ads without pay – and the ones that show it get better-matched applicants.\n\nOn Havn, standard job posts are free, and the first 25 companies get a Featured post free for 30 days. Reply here or DM me.\n\nhttps://havncareerhub.com\n#recruiting #hiring #norway #jobs",
+      "no": "Ansettelser i Norge denne uken: 2 123 nye stillinger fra 1 537 bedrifter.\n\nBare 4 % av annonsene oppgir lønn. Annonser med lønn får søkere som passer bedre.\n\nPå Havn er vanlige stillingsannonser gratis, og de 25 første bedriftene får en fremhevet annonse gratis i 30 dager. Send meg en melding.\n\nhttps://havncareerhub.com\n#rekruttering #jobb #norge"
+     }
+    },
+    {
+     "type": "newsletter",
+     "label": "Weekly email newsletter",
+     "time": "Monday 07:30",
+     "file": "newsletter.html",
+     "lang": "no",
+     "captions": {
+      "no": "Emne: 2 123 nye jobber denne uken – ukens utvalg fra Havn"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-13",
    "theme": "bergen",
@@ -286,36 +337,6 @@
      "captions": {
       "no": "Jobber du kan søke uten mye erfaring 🌿 1288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn",
       "en": "Jobs for getting started 🌿 1288 open jobs right now. See them all and apply directly with the employer – link in bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn"
-     },
-     "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "theme": "oslo",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Nye jobber i Oslo 🌿\n\n• Servitør / medarbeider på Røa – 260 kr per time + helgetill… – Japonise As (260 kr/t)\n• Miljøterapeut – Lillomarka bosenter, Oslo kommu… (599 100–726 900 kr/år)\n• Sykepleier - 100% stilling – Enhet hjemmetjenesten, seksjon… (606 200–752 700 kr/år)\n• Arkivfaglig førstekonsulent/ seniorkonsulent – Nasjonalarkivet (500 000–570 000 kr/år)\n• Ergoterapeut 1 – HM - Dagaktivitet for personer… (740 600 kr/år)\n\n1091 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn",
-      "en": "New jobs in Oslo 🌿\n\n• Servitør / medarbeider på Røa – 260 kr per time + helgetill… – Japonise As (260 kr/h)\n• Miljøterapeut – Lillomarka bosenter, Oslo kommu… (599 100–726 900 kr/yr)\n• Sykepleier - 100% stilling – Enhet hjemmetjenesten, seksjon… (606 200–752 700 kr/yr)\n• Arkivfaglig førstekonsulent/ seniorkonsulent – Nasjonalarkivet (500 000–570 000 kr/yr)\n• Ergoterapeut 1 – HM - Dagaktivitet for personer… (740 600 kr/yr)\n\n1091 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn"
-     },
-     "lang": "no"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Nye jobber i Oslo 🌿 1091 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
-      "en": "New jobs in Oslo 🌿 1091 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
      },
      "lang": "no",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
