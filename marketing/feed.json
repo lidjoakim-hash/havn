@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@35292dfe8e978a9e48f6628682c9ccf0a4a50154",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@5ac5cd6b3f15fca31d9d1e0ace905e9328444765",
  "days": [
+  {
+   "date": "2026-12-17",
+   "theme": "pay",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Jobber der lønnen står i annonsen 🌿\n\n• Bli med på et av Norges største offshoreprosjekter – JSG Norge (450 kr/t)\n• Vikariat som rådgivar - jurist – Statsforvalteren i Rogaland (620 000–750 000 kr/år)\n• Ønsker du å jobbe som økonom med tilsyn av private skoler – Utdanningsdirektoratet (546 500–650 000 kr/år)\n• Sykepleier/Vernepleier – Pleie og omsorg, Vestby kommune (50 000 kr/mnd)\n• Troppssersjant sambandstroppen – Finnmarksbrigaden, Porsanger ba… (490 300–656 500 kr/år)\n\n284 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#lønn #ledigstilling #jobb #norge #havn",
+      "en": "Jobs that show the pay 🌿\n\n• Bli med på et av Norges største offshoreprosjekter – JSG Norge (450 kr/h)\n• Vikariat som rådgivar - jurist – Statsforvalteren i Rogaland (620 000–750 000 kr/yr)\n• Ønsker du å jobbe som økonom med tilsyn av private skoler – Utdanningsdirektoratet (546 500–650 000 kr/yr)\n• Sykepleier/Vernepleier – Pleie og omsorg, Vestby kommune (50 000 kr/mo)\n• Troppssersjant sambandstroppen – Finnmarksbrigaden, Porsanger ba… (490 300–656 500 kr/yr)\n\n284 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#lønn #ledigstilling #jobb #norge #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Jobber der lønnen står i annonsen 🌿 284 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #lønn #ledigstilling #jobb #norge #havn",
+      "en": "Jobs that show the pay 🌿 284 open jobs right now. See them all and apply directly with the employer – link in bio. #lønn #ledigstilling #jobb #norge #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "theme": "remote",
@@ -310,36 +340,6 @@
      "captions": {
       "no": "Emne: 2 573 nye jobber denne uken – ukens utvalg fra Havn"
      }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "theme": "bergen",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Nye jobber i Bergen 🌿\n\n• Medarbeider (16–19 år) til ungdomsredaksjon i BAKOM! – BAKOM, Vestnorsk Filmsenter As (200 kr/t)\n• Vil du tjene godt, utvikle deg, og bli med på vårt vekst ev… – ABMARKETING AS (56 000 kr/mnd)\n• Vi søker en engasjert assistent til skolen vår. – Bjørgvin Montessoriskole\n• Avdelingsleder til Bergen Storsenter – Digg\n• Kafemedarbeidere søkes til Byhyggen på Galleriet – Pasali Matgleder AS (avdeling B…\n\n275 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
-      "en": "New jobs in Bergen 🌿\n\n• Medarbeider (16–19 år) til ungdomsredaksjon i BAKOM! – BAKOM, Vestnorsk Filmsenter As (200 kr/h)\n• Vil du tjene godt, utvikle deg, og bli med på vårt vekst ev… – ABMARKETING AS (56 000 kr/mo)\n• Vi søker en engasjert assistent til skolen vår. – Bjørgvin Montessoriskole\n• Avdelingsleder til Bergen Storsenter – Digg\n• Kafemedarbeidere søkes til Byhyggen på Galleriet – Pasali Matgleder AS (avdeling B…\n\n275 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
-     },
-     "lang": "no"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Nye jobber i Bergen 🌿 275 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
-      "en": "New jobs in Bergen 🌿 275 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
-     },
-     "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
     }
    ]
   }
