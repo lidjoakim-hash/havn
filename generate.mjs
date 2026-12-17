@@ -314,7 +314,7 @@ async function put(path, html) {
 const all = (await fetchJobs()).map((j) => (j._payDone ? j : enrichPay(j)));
 // Jobs from partner feeds (Jobicy, Arbeitnow, Remote OK) stay in the app only and link back to the original ad; no copies for search engines.
 // NAV, Arbetsförmedlingen (CC0) and companies' own career pages get their own pages.
-const live = all.filter((j) => j.status === "active" && (j.expiresAt || 0) > now && isPublic(j));
+const live = all.filter((j) => j.status === "active" && (j.expiresAt || 0) > now && isPublic(j) && (!j.country || j.country === "Norway")); // Norway-only: no static pages for jobs abroad
 console.log(`Jobs: ${all.length} total, ${live.length} live`);
 
 for (const d of ["jobs", "by", "en", "ro"]) await rm(d, { recursive: true, force: true });
