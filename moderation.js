@@ -12,21 +12,20 @@ function havnModerate(text) {
     ["hide", "Only one gender", /\b(?:kun|bare)\s+(?:kvinner|menn|kvinnelige|mannlige|jenter|gutter|damer)\b/i],
     ["hide", "Only one gender", /\bendast\s+(?:kvinnor|män|kvinnliga|manliga|tjejer|killar)\b/i],
     ["hide", "Only one gender", /\bnur\s+(?:frauen|männer|weibliche|männliche)\b/i],
-    ["hide", "Only one gender", /\bdoar\s+(?:femei|bărbați|barbati|fete|băieți|baieti|doamne)\b/i],
     // age limits (upper limits under 60 only; "18+" is fine)
-    ["hide", "Age limit", /\b(?:not older than|no older than|ikke eldre enn|ikkje eldre enn|inte äldre än|nicht älter als|maximum age|max(?:imum)? alder|maxålder|vârsta maximă|varsta maxima)\s*(?:of\s*)?(?:[2-5]\d)\b/i],
+    ["hide", "Age limit", /\b(?:not older than|no older than|ikke eldre enn|ikkje eldre enn|inte äldre än|nicht älter als|maximum age|max(?:imum)? alder|maxålder)\s*(?:of\s*)?(?:[2-5]\d)\b/i],
     ["hide", "Age limit", /\b(?:you (?:are|must be|should be)|du (?:er|må være|bør være|skal være)|du är|du måste vara|candidates? (?:must be|should be)|søkere (?:må være|bør være)|sökande (?:ska|bör) vara)\s+(?:under|max\.?|maks\.?|högst|between|mellom|mellan)\s*(?:[2-5]\d)\s*(?:(?:-|–|and|og|och)\s*[2-5]\d\s*)?(?:years|yrs|år)\b/i],
-    ["review", "Age range mentioned", /\b(?:aged?|ages|alder|ålder|vârsta|varsta|alter|age)\s*:?\s*(?:between|mellom|mellan|între|intre|zwischen)?\s*(?:1[6-9]|[2-5]\d)\s*(?:-|–|to|til|och|og|și|si|und|bis)\s*(?:[2-5]\d)\b(?!\s*(?:%|kr|nok|sek|eur|€|\$|timer|hours|t\/))/i],
+    ["review", "Age range mentioned", /\b(?:aged?|ages|alder|ålder|alter|age)\s*:?\s*(?:between|mellom|mellan|zwischen)?\s*(?:1[6-9]|[2-5]\d)\s*(?:-|–|to|til|och|og|und|bis)\s*(?:[2-5]\d)\b(?!\s*(?:%|kr|nok|sek|eur|€|\$|timer|hours|t\/))/i],
     // pregnancy, marriage, children
-    ["hide", "Pregnancy or family status", /\b(?:not pregnant|ikke gravid|inte gravid|nu (?:este )?însărcinată|unmarried only|ugift|ogift|no children|ingen barn|without children|fără copii)\b/i],
+    ["hide", "Pregnancy or family status", /\b(?:not pregnant|ikke gravid|inte gravid|unmarried only|ugift|ogift|no children|ingen barn|without children)\b/i],
     // origin
     ["hide", "Excludes by origin", /\b(?:no foreigners|ingen utlendinger|inga utlänningar|keine ausländer|white (?:only|candidates|people)|caucasian only|ethnic (?:norwegians?|swedes?s?) only|etnisk norsk)\b/i],
     ["review", "Citizenship requirement", /\b(?:only|kun|endast|nur)\s+(?:for\s+)?(?:norwegian|swedish|german|norske|svenska|deutsche|eu|eøs|eea)\s+(?:citizens|nationals|statsborgere|medborgare|staatsbürger)\b/i],
     ["review", "Native speaker wanted", /\bnative\s+(?:english|norwegian|swedish|german|danish|dutch|french|spanish)?\s*speakers?\b/i],
     // looks
-    ["review", "Looks or photo", /\b(?:good[- ]looking (?:candidates?|people|wom[ae]n|men|girls?|staff|person)|attractive (?:appearance|woman|women|man|men|girl|lady)|pleasant appearance|well[- ]groomed appearance required|pen og blid|aspect fizic plăcut|aspect fizic placut|prezență plăcută|prezenta placuta|photo required|bilde må legges ved)\b/i],
+    ["review", "Looks or photo", /\b(?:good[- ]looking (?:candidates?|people|wom[ae]n|men|girls?|staff|person)|attractive (?:appearance|woman|women|man|men|girl|lady)|pleasant appearance|well[- ]groomed appearance required|pen og blid|photo required|bilde må legges ved)\b/i],
     // young
-    ["review", "Asks for young people", /\b(?:young (?:and|&) (?:dynamic|energetic)|young (?:woman|women|man|men|girls?|people) (?:wanted|needed)|ung og (?:sprek|energisk|dynamisk)|tânără|tanara|tânăr(?:ă)? și dinamic|ung och (?:pigg|energisk))\b/i],
+    ["review", "Asks for young people", /\b(?:young (?:and|&) (?:dynamic|energetic)|young (?:woman|women|man|men|girls?|people) (?:wanted|needed)|ung og (?:sprek|energisk|dynamisk)|ung och (?:pigg|energisk))\b/i],
     // religion
     ["review", "Faith requirement", /\b(?:christian|kristen|muslim|katolsk|catholic|ortodox|orthodox)\b.{0,50}\b(?:required|requirement|krav|must|må|skal|obligatoriu|is a must)\b/i],
   ];

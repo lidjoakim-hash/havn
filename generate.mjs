@@ -243,6 +243,12 @@ function topCats(jobs, n = 3) {
   const c = {}; for (const j of jobs) if (j.category && j.category !== "Other") c[j.category] = (c[j.category] || 0) + 1;
   return Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, n);
 }
+// Short employer call-to-action on every landing page (only facts that are true on the site: pay must be stated, Standard is free at launch)
+function employerCta(en) {
+  return en
+    ? `<div class="meta" style="margin-top:28px;padding:16px;border:1px solid #E6DDCC;border-radius:16px;background:#FFFDF8"><b>Hiring in Norway?</b> Jobs posted directly on Havn always show the pay, so applicants know what they are applying for. A standard listing is free at launch. <a href="${SITE}/arbeidsgiver/">How it works and prices</a> · <a href="${SITE}/#post">Post a job</a></div>`
+    : `<div class="meta" style="margin-top:28px;padding:16px;border:1px solid #E6DDCC;border-radius:16px;background:#FFFDF8"><b>Ansetter du?</b> Stillinger lagt ut direkte på Havn viser alltid lønnen, så søkerne vet hva de søker på. Standard annonse er gratis i lanseringen. <a href="${SITE}/arbeidsgiver/">Slik fungerer det, og priser</a> · <a href="${SITE}/#post">Legg ut stilling</a></div>`;
+}
 // one landing page: heading, short intro, optional link sections, then the newest jobs
 function landing({ title, h1, intro, path, jobs, desc, lang = "nb", crumbs = [], sections = "", alternates = null }) {
   const sorted = jobs.slice().sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
@@ -250,7 +256,7 @@ function landing({ title, h1, intro, path, jobs, desc, lang = "nb", crumbs = [],
   const en = lang === "en";
   const more = sorted.length > shown.length ? `<p><a class="btn" href="${SITE}/">${en ? `See all ${sorted.length} jobs in Havn` : `Se alle ${sorted.length} jobber i Havn`}</a></p>` : "";
   const crumbHtml = crumbs.length ? `<p class="meta">${crumbs.map(([n, h]) => `<a href="${SITE}${h}">${esc(n)}</a>`).join(" › ")}</p>` : "";
-  const body = `${crumbHtml}<h1>${esc(h1)}</h1><p class="meta">${esc(intro)}</p>${sections}<h2>${en ? "Newest jobs" : "Nyeste jobber"} (${sorted.length})</h2><ul class="jobs">${shown.map((j) => jobRow(j, lang)).join("")}</ul>${more}`;
+  const body = `${crumbHtml}<h1>${esc(h1)}</h1><p class="meta">${esc(intro)}</p>${sections}<h2>${en ? "Newest jobs" : "Nyeste jobber"} (${sorted.length})</h2><ul class="jobs">${shown.map((j) => jobRow(j, lang)).join("")}</ul>${more}${employerCta(en)}`;
   const jsonld = [
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [[en ? "Home" : "Hjem", "/"], ...crumbs, [h1, path]].map(([n, h], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: `${SITE}${h}` })) },
     { "@context": "https://schema.org", "@type": "ItemList", numberOfItems: sorted.length, itemListElement: shown.slice(0, 25).map((j, i) => ({ "@type": "ListItem", position: i + 1, url: isPublic(j) ? `${SITE}/job/${j.id}/` : `${SITE}/#job-${j.id}` })) },
@@ -317,7 +323,7 @@ const all = (await fetchJobs()).map((j) => (j._payDone ? j : enrichPay(j)));
 const live = all.filter((j) => j.status === "active" && (j.expiresAt || 0) > now && isPublic(j) && (!j.country || j.country === "Norway")); // Norway-only: no static pages for jobs abroad
 console.log(`Jobs: ${all.length} total, ${live.length} live`);
 
-for (const d of ["jobs", "by", "en", "ro"]) await rm(d, { recursive: true, force: true });
+for (const d of ["jobs", "by", "en", "ro", "arbeidsgiver"]) await rm(d, { recursive: true, force: true });
 const urls = [`${SITE}/`, `${SITE}/jobs/`];
 
 // job pages: keep the ones that exist, add new ones, remove closed ones (full rebuild once a week or with FULL=1)
@@ -380,6 +386,42 @@ for (const [city, js] of cities) {
   await put(`/by/${slug(city)}/`, landing({ title: `Ledige jobber i ${city} (${js.length})`, h1: `Ledige jobber i ${city}`, desc: `${js.length} ledige jobber i ${city}. Lønn vises når den er oppgitt. Oppdatert flere ganger om dagen. Gratis for jobbsøkere.`, intro, path: `/by/${slug(city)}/`, jobs: js, crumbs: [["Alle jobber", "/jobs/"]], sections: sec }));
   urls.push(`${SITE}/by/${slug(city)}/`);
 }
+
+// ---------- employer pages: /arbeidsgiver/ and one per larger city ----------
+const PRICES = [["Standard", "Gratis i lanseringen", "1 stilling i 30 dager, manuell gjennomgang, synlig i søk og kategorisider"], ["Boost", "930 kr per annonse", "Uthevet og festet i kategorien i 7 dager, først i ukens oversikt"], ["Featured", "2 340 kr per annonse", "Festet øverst på Havn i 30 dager, delt i Havns sosiale kanaler"], ["Hiring Pro", "4 100 kr per måned eller 35 200 kr per år", "Ubegrenset antall stillinger, bedriftsside, verifisert merke, søkerinnboks"]];
+const empFaq = (city) => [
+  ["Hva koster det å legge ut en stilling på Havn?", "En standard annonse er gratis i lanseringen. Boost koster 930 kr og Featured 2 340 kr per annonse, Hiring Pro 4 100 kr per måned. Alle priser er i kroner og det legges ikke til mva."],
+  ["Hva må jeg oppgi i annonsen?", "Lønn og arbeidssted er påkrevde felt, slik at søkerne vet hva de søker på. Du kan lime inn en eksisterende annonse eller noen stikkord, så fyller Havn ut skjemaet. Du leser gjennom og sender inn."],
+  ["Hvor lang tid tar det før annonsen er ute?", "Annonser leses gjennom manuelt, og går vanligvis live innen én arbeidsdag."],
+  [`Når nås søkere i ${city}?`, `Annonsen vises i søk, på kategori- og byside${city === "Norge" ? "r" : "r for " + city} og i Havns app. Søkere kan sende CV direkte eller bruke din søknadslenke.`],
+];
+const empCities = cities.filter(([, js]) => js.length >= 10).slice(0, 30);
+for (const [city, js] of empCities) {
+  const top = topCats(js).map(([c, n]) => `${nameOfCat(c).toLowerCase()} (${n})`).join(", ");
+  const faq = empFaq(city);
+  const body = `<p class="meta"><a href="${SITE}/arbeidsgiver/">For arbeidsgivere</a></p><h1>Rekruttere i ${esc(city)}: legg ut stilling på Havn</h1>
+<p class="meta">Akkurat nå ligger det ${js.length} ledige stillinger i ${esc(city)} på Havn${top ? `, flest innen ${esc(top)}` : ""}. ${esc(payLine(js, "nb"))} Stillinger lagt ut direkte på Havn viser alltid lønnen, og det gir færre søkere som ikke passer.</p>
+<p><a class="btn" href="${SITE}/#post">Legg ut stilling</a> <a class="btn" href="${SITE}/by/${slug(city)}/">Se jobbene i ${esc(city)}</a></p>
+<h2>Priser (kr, uten mva)</h2><ul>${PRICES.map(([n, p, d]) => `<li><b>${n}</b>: ${p}. ${d}.</li>`).join("")}</ul>
+<h2>Vanlige spørsmål</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}
+<p class="meta">Spørsmål før du legger ut? Skriv til <a href="mailto:havn.careerhub@gmail.com">havn.careerhub@gmail.com</a>.</p>`;
+  const jsonld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
+  await put(`/arbeidsgiver/${slug(city)}/`, page({ title: `Rekruttere i ${city}: legg ut stilling`, description: `Legg ut stilling i ${city} på Havn. Annonsen viser lønn, gratis standardannonse i lanseringen, priser i kr uten mva.`, canonical: `${SITE}/arbeidsgiver/${slug(city)}/`, body, jsonld }));
+  urls.push(`${SITE}/arbeidsgiver/${slug(city)}/`);
+}
+{
+  const faq = empFaq("Norge");
+  const body = `<h1>Legg ut stilling på Havn</h1><p class="meta">Havn samler ledige jobber i Norge. Stillinger lagt ut direkte på Havn viser alltid lønnen, og arbeidsgivere svarer alle søkere. Det gir søkere som vet hva de søker på, og færre uten bakgrunn for stillingen.</p>
+<p><a class="btn" href="${SITE}/#post">Legg ut stilling</a></p>
+<h2>Priser (kr, uten mva)</h2><ul>${PRICES.map(([n, p, d]) => `<li><b>${n}</b>: ${p}. ${d}.</li>`).join("")}</ul>
+<h2>Etter by</h2>${linkList(empCities.map(([c, js]) => [`Rekruttere i ${c}`, `/arbeidsgiver/${slug(c)}/`, js.length]))}
+<h2>Vanlige spørsmål</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}
+<p class="meta">Spørsmål? Skriv til <a href="mailto:havn.careerhub@gmail.com">havn.careerhub@gmail.com</a>.</p>`;
+  const jsonld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
+  await put(`/arbeidsgiver/`, page({ title: "Legg ut stilling i Norge", description: "Legg ut stilling på Havn. Annonsen viser lønn, gratis standardannonse i lanseringen, priser i kroner uten mva.", canonical: `${SITE}/arbeidsgiver/`, body, jsonld }));
+  urls.push(`${SITE}/arbeidsgiver/`);
+}
+console.log(`Employer pages: ${empCities.length + 1}`);
 
 const indexBody = `<h1>Alle ledige jobber på Havn</h1><p class="meta">${live.length} ledige stillinger. Oppdateres flere ganger om dagen.</p>
 <h2>Etter kategori</h2><div class="links">${Object.keys(byCat).sort().map((c) => `<div><a href="${SITE}/jobs/${slug(c)}/">${esc(CAT_NO[c] || c)}</a> (${byCat[c].length})</div>`).join("")}</div>
