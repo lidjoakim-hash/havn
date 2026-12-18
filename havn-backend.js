@@ -11,6 +11,7 @@
     try{const {data}=await sb.auth.getSession();session=data.session||null}catch(e){session=null}
     if(session){try{const {data}=await sb.rpc("is_admin");isAdmin=!!data}catch(e){isAdmin=false}}
     if(/access_token=|error_description=/.test(location.hash)){history.replaceState(null,"",location.pathname+location.search)}
+    if(session){try{const rh=localStorage.getItem("havn.returnHash");localStorage.removeItem("havn.returnHash");if(rh&&rh!==location.hash)location.hash=rh}catch(_){}}
     renderAuthButton();
   })();
   sb.auth.onAuthStateChange((ev,s)=>{ready.then(()=>{const before=session?.user?.id||null,after=s?.user?.id||null;if(before!==after){session=s;location.reload()}})});
@@ -136,7 +137,8 @@
     document.getElementById("authCancel").onclick=close;document.getElementById("authScrim").addEventListener("click",e=>{if(e.target.id==="authScrim")close()});
     document.getElementById("authEmail").focus();
     document.getElementById("authForm").addEventListener("submit",async e=>{e.preventDefault();const email=document.getElementById("authEmail").value.trim();const m=document.getElementById("authMsg");
-      const {error}=await sb.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname+location.hash}});
+      try{localStorage.setItem("havn.returnHash",location.hash||"")}catch(_){}
+      const {error}=await sb.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+"/"}});
       m.innerHTML=`<div class="notice ${error?"err":"ok"}">${esc(error?s.fail:s.sent)}</div>`});
   }
   window.havn={sb,track:(j,k)=>sb.rpc("track",{j:String(j).slice(0,120),k}).then(()=>{},()=>{}),totals:j=>sb.rpc("job_totals",{j}).then(r=>(r.data&&r.data[0])||{views:0,applies:0},()=>({views:0,applies:0})),signIn,refresh:renderAuthButton,signOut:()=>sb.auth.signOut(),invoke:(name,body)=>sb.functions.invoke(name,{body:body||{}}),isSignedIn:()=>!!session,config:cfg};
