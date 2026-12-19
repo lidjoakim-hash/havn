@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@dc81c584e797ab1c5c019ed097a8621b66366761",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@841a83aa01a30a9e7f04d5194633b30c0480e5a2",
  "days": [
+  {
+   "date": "2026-12-19",
+   "theme": "noexp",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Jobber du kan søke uten mye erfaring 🌿\n\n• Tilkallingsvikarer – Sør-Tromsøya sykehjem, Tromsø k… (418 600–515 800 kr/år)\n• Deltidsmedarbeider i engasjement – Forsyningssikkerhet og b… – Direktoratet for medisinske pro… (297 kr/t)\n• Tilkallingsvikar barnehage – Hallset barnehager, Trondheim k…\n• Assistent – Gjørtlervegen barnehage, Trondh…\n• Kokk deltid / ekstrahjelp - Chef part time / extra – Hereford & Friends Steakhouse S…\n\n1022 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+      "en": "Jobs for getting started 🌿\n\n• Tilkallingsvikarer – Sør-Tromsøya sykehjem, Tromsø k… (418 600–515 800 kr/yr)\n• Deltidsmedarbeider i engasjement – Forsyningssikkerhet og b… – Direktoratet for medisinske pro… (297 kr/h)\n• Tilkallingsvikar barnehage – Hallset barnehager, Trondheim k…\n• Assistent – Gjørtlervegen barnehage, Trondh…\n• Kokk deltid / ekstrahjelp - Chef part time / extra – Hereford & Friends Steakhouse S…\n\n1022 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Jobber du kan søke uten mye erfaring 🌿 1022 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+      "en": "Jobs for getting started 🌿 1022 open jobs right now. See them all and apply directly with the employer – link in bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "theme": "oslo",
@@ -286,36 +316,6 @@
      "captions": {
       "no": "Fjernjobber du kan ta hjemmefra 🌿 6 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #remotejobs #remotework #workfromhome #europejobs #havn",
       "en": "Remote jobs you can do from home 🌿 6 open jobs right now. See them all and apply directly with the employer – link in bio. #remotejobs #remotework #workfromhome #europejobs #havn"
-     },
-     "lang": "en",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "theme": "intl",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Jobber i Norge – norsk ikke påkrevd 🌿\n\n• Elektrikere / Electricians no DSB needed – NH Bemanning AS (330 kr/t)\n• Sous-chef, Graffi Grill Midtbyen – Fox Grill Nordre As\n• Senior machine learning engineer – Fremtind\n• Distriktsansvarlig selger – Red Bull\n• Sales & GTM Trainee – Vaskeladden\n\n483 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#jobsinnorway #workinnorway #jobbinorge #havn",
-      "en": "Jobs in Norway – no Norwegian needed 🌿\n\n• Elektrikere / Electricians no DSB needed – NH Bemanning AS (330 kr/h)\n• Sous-chef, Graffi Grill Midtbyen – Fox Grill Nordre As\n• Senior machine learning engineer – Fremtind\n• Distriktsansvarlig selger – Red Bull\n• Sales & GTM Trainee – Vaskeladden\n\n483 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#jobsinnorway #workinnorway #jobbinorge #havn"
-     },
-     "lang": "en"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Jobber i Norge – norsk ikke påkrevd 🌿 483 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #jobsinnorway #workinnorway #jobbinorge #havn",
-      "en": "Jobs in Norway – no Norwegian needed 🌿 483 open jobs right now. See them all and apply directly with the employer – link in bio. #jobsinnorway #workinnorway #jobbinorge #havn"
      },
      "lang": "en",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
