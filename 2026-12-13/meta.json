@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-13",
+  "theme": "bergen",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Nye jobber i Bergen 🌿\n\n• Salgskonsulent – feltsalg i Bergen – Sky Rekruttering As (45 000 kr/mnd)\n• Har du lyst å bygge karriere, og tjene veldig godt samtidig? – ABMARKETING AS (42 000 kr/mnd)\n• Vil du være navet som får avdelingen til å lykkes? – Maritime Kapasiteter, Forsvarsm… (650 000–810 000 kr/år)\n• Søker Maskinfører / Håndmann – Fibercore As\n• Vikariat barnehagemedarbeider – Norlandia Sølvberget\n\n288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
+        "en": "New jobs in Bergen 🌿\n\n• Salgskonsulent – feltsalg i Bergen – Sky Rekruttering As (45 000 kr/mo)\n• Har du lyst å bygge karriere, og tjene veldig godt samtidig? – ABMARKETING AS (42 000 kr/mo)\n• Vil du være navet som får avdelingen til å lykkes? – Maritime Kapasiteter, Forsvarsm… (650 000–810 000 kr/yr)\n• Søker Maskinfører / Håndmann – Fibercore As\n• Vikariat barnehagemedarbeider – Norlandia Sølvberget\n\n288 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Nye jobber i Bergen 🌿 288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
+        "en": "New jobs in Bergen 🌿 288 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}
