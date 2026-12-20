@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@841a83aa01a30a9e7f04d5194633b30c0480e5a2",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@e75d31d0cb3570eb95f8824e2b0e374f3e91fb15",
  "days": [
+  {
+   "date": "2026-12-20",
+   "theme": "bergen",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Nye jobber i Bergen 🌿\n\n• Er du sulten på å tjene penger? – ABMARKETING AS (56 000 kr/mnd)\n• Vernepleier/sykepleier søkes til Stoltzen bosenter – Behandling, bo- og ressursveile…\n• Vizir søker: Kandidat innen Tech Strategy - IT strategirådg… – Vizir As\n• Miljøterapeut i 100% vikariat – avlastningsbolig med 7/14-t… – Aberia Omsorg & Assistanse AS\n• PhD position in Electrocatalysis and Bicarbonate Electrolys… – NORCE Research AS\n\n287 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
+      "en": "New jobs in Bergen 🌿\n\n• Er du sulten på å tjene penger? – ABMARKETING AS (56 000 kr/mo)\n• Vernepleier/sykepleier søkes til Stoltzen bosenter – Behandling, bo- og ressursveile…\n• Vizir søker: Kandidat innen Tech Strategy - IT strategirådg… – Vizir As\n• Miljøterapeut i 100% vikariat – avlastningsbolig med 7/14-t… – Aberia Omsorg & Assistanse AS\n• PhD position in Electrocatalysis and Bicarbonate Electrolys… – NORCE Research AS\n\n287 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Nye jobber i Bergen 🌿 287 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
+      "en": "New jobs in Bergen 🌿 287 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "theme": "noexp",
@@ -288,36 +318,6 @@
       "en": "Jobs that show the pay 🌿 263 open jobs right now. See them all and apply directly with the employer – link in bio. #lønn #ledigstilling #jobb #norge #havn"
      },
      "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "theme": "remote",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Fjernjobber du kan ta hjemmefra 🌿\n\n• Strategic Account Executive, Defence - Nordics & Baltics – Axon\n• Global Head of Quality & Regulatory Affairs Oral Health – Orkla\n• Commercial Account Executive – Zscaler\n• Software Engineering Manager, Billing & Integrations – Sanity\n\n6 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#remotejobs #remotework #workfromhome #europejobs #havn",
-      "en": "Remote jobs you can do from home 🌿\n\n• Strategic Account Executive, Defence - Nordics & Baltics – Axon\n• Global Head of Quality & Regulatory Affairs Oral Health – Orkla\n• Commercial Account Executive – Zscaler\n• Software Engineering Manager, Billing & Integrations – Sanity\n\n6 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#remotejobs #remotework #workfromhome #europejobs #havn"
-     },
-     "lang": "en"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Fjernjobber du kan ta hjemmefra 🌿 6 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #remotejobs #remotework #workfromhome #europejobs #havn",
-      "en": "Remote jobs you can do from home 🌿 6 open jobs right now. See them all and apply directly with the employer – link in bio. #remotejobs #remotework #workfromhome #europejobs #havn"
-     },
-     "lang": "en",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
     }
    ]
