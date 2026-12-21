@@ -1,6 +1,57 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@e75d31d0cb3570eb95f8824e2b0e374f3e91fb15",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@314374aaddb5df5899983fee6a06a6e39b933d11",
  "days": [
+  {
+   "date": "2026-12-21",
+   "theme": "stavanger",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Nye jobber i Stavanger-regionen 🌿\n\n• Helsefagarbeider i 90% fast stilling – Sola sykehjem avd 2C, Sola komm… (475 300–572 500 kr/år)\n• Rådgiver økonomi – Statsforvalteren i Rogaland (620 000–750 000 kr/år)\n• Er du sulten på å tjene penger? – ABMARKETING AS (56 000 kr/mnd)\n• Tavlemontør – Ansett AS\n• Vernepleier søkes! Gode kollegaer, høy trivsel og en jobb m… – Bo og aktivitet Nord: Tjensvoll…\n\n318 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#stavanger #sandnes #rogaland #ledigstilling #jobb #havn",
+      "en": "New jobs around Stavanger 🌿\n\n• Helsefagarbeider i 90% fast stilling – Sola sykehjem avd 2C, Sola komm… (475 300–572 500 kr/yr)\n• Rådgiver økonomi – Statsforvalteren i Rogaland (620 000–750 000 kr/yr)\n• Er du sulten på å tjene penger? – ABMARKETING AS (56 000 kr/mo)\n• Tavlemontør – Ansett AS\n• Vernepleier søkes! Gode kollegaer, høy trivsel og en jobb m… – Bo og aktivitet Nord: Tjensvoll…\n\n318 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#stavanger #sandnes #rogaland #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Nye jobber i Stavanger-regionen 🌿 318 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #stavanger #sandnes #rogaland #ledigstilling #jobb #havn",
+      "en": "New jobs around Stavanger 🌿 318 open jobs right now. See them all and apply directly with the employer – link in bio. #stavanger #sandnes #rogaland #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    },
+    {
+     "type": "linkedin",
+     "label": "LinkedIn post (employers)",
+     "time": "Monday 08:00",
+     "file": "linkedin.jpg",
+     "lang": "en",
+     "captions": {
+      "en": "Hiring in Norway this week: 2 986 new jobs from 2 118 companies.\n\nOnly 4% of ads say what the job pays. Candidates skip ads without pay – and the ones that show it get better-matched applicants.\n\nOn Havn, standard job posts are free, and the first 25 companies get a Featured post free for 30 days. Reply here or DM me.\n\nhttps://havncareerhub.com\n#recruiting #hiring #norway #jobs",
+      "no": "Ansettelser i Norge denne uken: 2 986 nye stillinger fra 2 118 bedrifter.\n\nBare 4 % av annonsene oppgir lønn. Annonser med lønn får søkere som passer bedre.\n\nPå Havn er vanlige stillingsannonser gratis, og de 25 første bedriftene får en fremhevet annonse gratis i 30 dager. Send meg en melding.\n\nhttps://havncareerhub.com\n#rekruttering #jobb #norge"
+     }
+    },
+    {
+     "type": "newsletter",
+     "label": "Weekly email newsletter",
+     "time": "Monday 07:30",
+     "file": "newsletter.html",
+     "lang": "no",
+     "captions": {
+      "no": "Emne: 2 986 nye jobber denne uken – ukens utvalg fra Havn"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "theme": "bergen",
@@ -286,36 +337,6 @@
      "captions": {
       "no": "Nye jobber i Oslo 🌿 1255 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
       "en": "New jobs in Oslo 🌿 1255 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
-     },
-     "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "theme": "pay",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Jobber der lønnen står i annonsen 🌿\n\n• Faglært miljøterapeut – 100 % fast medleverstilling i Oslo – Eos Utvikling As (652 451–761 548 kr/år)\n• Voksen kvinne søker BPA assistenter! – Medvind Assistanse AS (236 kr/t)\n• Medarbeider i administrativ stab - rådgiver – Statsforvalteren i Rogaland (620 000–750 000 kr/år)\n• Vi søker barnehagelærere til vikaroppdrag på fulltid fra ja… – Barnehagesentralen AS (325 kr/t)\n• Sjukepleiar i Florø Sentrum Heimeteneste – Kinn kommune (24 000 kr/mnd)\n\n263 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#lønn #ledigstilling #jobb #norge #havn",
-      "en": "Jobs that show the pay 🌿\n\n• Faglært miljøterapeut – 100 % fast medleverstilling i Oslo – Eos Utvikling As (652 451–761 548 kr/yr)\n• Voksen kvinne søker BPA assistenter! – Medvind Assistanse AS (236 kr/h)\n• Medarbeider i administrativ stab - rådgiver – Statsforvalteren i Rogaland (620 000–750 000 kr/yr)\n• Vi søker barnehagelærere til vikaroppdrag på fulltid fra ja… – Barnehagesentralen AS (325 kr/h)\n• Sjukepleiar i Florø Sentrum Heimeteneste – Kinn kommune (24 000 kr/mo)\n\n263 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#lønn #ledigstilling #jobb #norge #havn"
-     },
-     "lang": "no"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Jobber der lønnen står i annonsen 🌿 263 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #lønn #ledigstilling #jobb #norge #havn",
-      "en": "Jobs that show the pay 🌿 263 open jobs right now. See them all and apply directly with the employer – link in bio. #lønn #ledigstilling #jobb #norge #havn"
      },
      "lang": "no",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
