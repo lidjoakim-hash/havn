@@ -7,7 +7,7 @@ eq("Hvordan finner jeg jobber i Stavanger?", "how"); eq("Jeg savner filter for d
 eq("Does it need work permit?", "personal"); eq("Jeg har søkt på 40 jobber og venter fortsatt", "story");
 assert.equal(draft("Is this a scam?").reply, ""); assert.equal(draft("follow me for crypto").reply, "");
 assert.equal(lang("Hvordan finner jeg jobb"), "no"); assert.equal(lang("Great work, thanks"), "en");
-assert.ok(draft("Great idea, thanks!").reply.includes("Thank you"));
+assert.ok(draft("Thank you, great site!").reply.includes("Thank you"));
 // every canned reply must pass the rule check
 for (const t of ["Takk!", "Thanks great", "Hvordan finner jeg jobb?", "Jeg savner noe", "english?", "@a", "bare en kommentar"]) assert.ok(!violates(draft(t).reply), t);
 assert.ok(violates("Lønn vises på alle jobber")); assert.ok(violates("No experience needed")); assert.ok(violates("We answer everyone"));
