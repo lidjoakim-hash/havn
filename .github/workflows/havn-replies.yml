@@ -1,0 +1,35 @@
+name: Havn reply drafts
+
+# Manual: paste comments (one per line, "@name: text") and get reply drafts in the run summary and as an artifact.
+# Sends and posts nothing. Personal threads get no draft.
+on:
+  workflow_dispatch:
+    inputs:
+      comments:
+        description: "Comments, one per line, e.g. @kari: Takk, så bra!"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  drafts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Tests
+        run: node scripts/test/reply-drafts.test.mjs
+      - name: Draft replies
+        env:
+          COMMENTS: ${{ inputs.comments }}
+        run: |
+          printf '%s\n' "$COMMENTS" > comments.txt
+          node scripts/reply-drafts.mjs comments.txt
+          cat out/reply-drafts.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reply-drafts
+          path: out/reply-drafts.md
