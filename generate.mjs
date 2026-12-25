@@ -262,7 +262,9 @@ function landing({ title, h1, intro, path, jobs, desc, lang = "nb", crumbs = [],
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [[en ? "Home" : "Hjem", "/"], ...crumbs, [h1, path]].map(([n, h], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: `${SITE}${h}` })) },
     { "@context": "https://schema.org", "@type": "ItemList", numberOfItems: sorted.length, itemListElement: shown.slice(0, 25).map((j, i) => ({ "@type": "ListItem", position: i + 1, url: isPublic(j) ? `${SITE}/job/${j.id}/` : `${SITE}/#job-${j.id}` })) },
   ];
-  return page({ title: `${title} | Havn`, description: desc, canonical: `${SITE}${path}`, body, jsonld, lang, alternates });
+  const noindex = jobs.length < MIN_INDEX;
+  if (noindex) thin.add(`${SITE}${path}`);
+  return page({ title: `${title} | Havn`, description: desc, canonical: `${SITE}${path}`, body, jsonld, lang, alternates, noindex });
 }
 const linkList = (items) => `<div class="links">${items.map(([name, href, n]) => `<div><a href="${SITE}${href}">${esc(name)}</a>${n != null ? ` (${n})` : ""}</div>`).join("")}</div>`;
 
@@ -346,14 +348,14 @@ for (const j of live) {
   const c = normCity(j); if (c) (byCity[c] ||= []).push(j);
 }
 const nameOfCat = (c) => CAT_NO[c] || c;
-const MIN_CITY = 10, MIN_COMBO = 15;
+// List pages with few jobs still work for visitors but are kept out of search (many near-empty pages count against the whole site).
+const thin = new Set(), MIN_INDEX = 10;
 const TOPICS = [
   { key: "deltid", name: "Deltidsjobber", h1: "Deltidsjobber i Norge", test: (j) => j.country === "Norway" && j.jobType === "Part-time", intro: "Deltidsstillinger i Norge fra NAV og arbeidsgivere, for deg som vil jobbe ved siden av studier, familie eller en annen jobb.", city: (c) => `Deltidsjobber i ${c}` },
   { key: "sesongjobb", name: "Sesongjobber og ekstrahjelp", h1: "Sesongjobber og ekstrahjelp i Norge", test: (j) => j.country === "Norway" && (j.jobType === "Seasonal" || /(sesong|julehjelp|sommerjobb|ekstrahjelp)/i.test(j.title || "")), intro: "Sesongjobber, sommerjobber, julehjelp og ekstrahjelp i Norge.", city: (c) => `Sesongjobber og ekstrahjelp i ${c}` },
   { key: "uten-erfaring", name: "Jobber uten krav til erfaring", h1: "Jobber uten krav til erfaring i Norge", test: (j) => j.country === "Norway" && j.noExperience, intro: "Stillinger i Norge der du kan begynne uten tidligere erfaring: opplæring gis, eller annonsen ber om nyutdannede og nybegynnere.", city: (c) => `Jobber uten erfaring i ${c}` },
   { key: "fjernarbeid", name: "Fjernjobber og hjemmekontor", h1: "Fjernjobber og hjemmekontor", test: (j) => j.workplace === "remote", intro: "Jobber du kan gjøre helt eller delvis på avstand, fra Norge, Norden og resten av Europa.", city: null },
 ];
-// Only list pages with enough jobs to be useful on their own (many near-empty pages count against the whole site).
 const catPages = [], cityPages = [];
 const popular = []; // links for the all-jobs page
 for (const [cat, js] of Object.entries(byCat)) {
@@ -365,7 +367,7 @@ for (const t of TOPICS) {
   if (js.length < 5) continue;
   const cityLinks = [];
   const byC = {}; for (const j of js) { const c = normCity(j); if (c) (byC[c] ||= []).push(j); }
-  if (t.city) for (const [c, cj] of Object.entries(byC).sort((a, b) => b[1].length - a[1].length)) if (cj.length >= MIN_COMBO) {
+  if (t.city) for (const [c, cj] of Object.entries(byC).sort((a, b) => b[1].length - a[1].length)) if (cj.length >= 5) {
     await put(`/by/${slug(c)}/${t.key}/`, landing({ title: t.city(c), h1: t.city(c), desc: `${cj.length} ${t.name.toLowerCase()} i ${c} på Havn. Lønn vises når den er oppgitt.`, intro: `${t.name} i ${c}. ${payLine(cj, "nb")}`.trim(), path: `/by/${slug(c)}/${t.key}/`, jobs: cj, crumbs: [["Alle jobber", "/jobs/"], [`Jobber i ${c}`, `/by/${slug(c)}/`]] }));
     urls.push(`${SITE}/by/${slug(c)}/${t.key}/`); cityLinks.push([c, `/by/${slug(c)}/${t.key}/`, cj.length]);
   }
@@ -374,9 +376,9 @@ for (const t of TOPICS) {
   urls.push(`${SITE}/jobs/${t.key}/`); popular.push([t.name, `/jobs/${t.key}/`, js.length]);
 }
 // Norwegian cities from 3 jobs; other countries only for clean city names with 10+ jobs (location strings from some feeds are messy)
-const cities = Object.entries(byCity).filter(([c, js]) => (js.filter((j) => j.country === "Norway").length >= js.length / 2 && js.length >= MIN_CITY) || (js.length >= 10 && !/[,/(]|\d|anywhere|remote|office|worldwide|europe/i.test(c))).sort((a, b) => b[1].length - a[1].length);
+const cities = Object.entries(byCity).filter(([c, js]) => (js.filter((j) => j.country === "Norway").length >= js.length / 2 && js.length >= 3) || (js.length >= 10 && !/[,/(]|\d|anywhere|remote|office|worldwide|europe/i.test(c))).sort((a, b) => b[1].length - a[1].length);
 for (const [city, js] of cities) {
-  const cats = Object.entries(byCat).map(([c]) => [c, js.filter((j) => j.category === c)]).filter(([, cj]) => cj.length >= MIN_COMBO).sort((a, b) => b[1].length - a[1].length);
+  const cats = Object.entries(byCat).map(([c]) => [c, js.filter((j) => j.category === c)]).filter(([, cj]) => cj.length >= 8).sort((a, b) => b[1].length - a[1].length);
   for (const [cat, cj] of cats) {
     await put(`/by/${slug(city)}/${slug(cat)}/`, landing({ title: `${nameOfCat(cat)} – ledige jobber i ${city}`, h1: `${nameOfCat(cat)} i ${city}`, desc: `${cj.length} ledige stillinger innen ${nameOfCat(cat).toLowerCase()} i ${city}. Lønn vises når den er oppgitt.`, intro: `Ledige stillinger innen ${nameOfCat(cat).toLowerCase()} i ${city}. ${payLine(cj, "nb")}`.trim(), path: `/by/${slug(city)}/${slug(cat)}/`, jobs: cj, crumbs: [["Alle jobber", "/jobs/"], [`Jobber i ${city}`, `/by/${slug(city)}/`]] }));
     urls.push(`${SITE}/by/${slug(city)}/${slug(cat)}/`);
@@ -384,7 +386,7 @@ for (const [city, js] of cities) {
   const intlN = js.filter((j) => intlJob(j)).length;
   const top = topCats(js).map(([c, n]) => `${nameOfCat(c).toLowerCase()} (${n})`).join(", ");
   const intro = `${js.length} ledige jobber i ${city} akkurat nå, fra NAV og arbeidsgivere, oppdatert flere ganger om dagen.${top ? ` Flest innen ${top}.` : ""} ${payLine(js, "nb")}${intlN >= 3 ? ` ${intlN} av jobbene passer for deg som ikke snakker norsk.` : ""} Lønn vises når arbeidsgiveren har oppgitt den. Vi gjetter aldri.`.replace(/\s+/g, " ").trim();
-  const topicLinks = TOPICS.filter((t) => t.city).map((t) => [t, js.filter(t.test)]).filter(([, tj]) => tj.length >= MIN_COMBO).map(([t, tj]) => [t.city(city), `/by/${slug(city)}/${t.key}/`, tj.length]);
+  const topicLinks = TOPICS.filter((t) => t.city).map((t) => [t, js.filter(t.test)]).filter(([, tj]) => tj.length >= 5).map(([t, tj]) => [t.city(city), `/by/${slug(city)}/${t.key}/`, tj.length]);
   const sec = `${cats.length ? `<h2>Etter fagfelt i ${esc(city)}</h2>${linkList(cats.map(([c, cj]) => [`${nameOfCat(c)} i ${city}`, `/by/${slug(city)}/${slug(c)}/`, cj.length]))}` : ""}${topicLinks.length ? `<h2>Andre søk i ${esc(city)}</h2>${linkList(topicLinks)}` : ""}<h2>Andre byer</h2>${linkList(cities.filter(([c, cj]) => c !== city && cj.filter((j) => j.country === "Norway").length >= cj.length / 2).slice(0, 14).map(([c, cj]) => [`Jobber i ${c}`, `/by/${slug(c)}/`, cj.length]))}`;
   await put(`/by/${slug(city)}/`, landing({ title: `Ledige jobber i ${city} (${js.length})`, h1: `Ledige jobber i ${city}`, desc: `${js.length} ledige jobber i ${city}. Lønn vises når den er oppgitt. Oppdatert flere ganger om dagen. Gratis for jobbsøkere.`, intro, path: `/by/${slug(city)}/`, jobs: js, crumbs: [["Alle jobber", "/jobs/"]], sections: sec }));
   urls.push(`${SITE}/by/${slug(city)}/`);
@@ -409,8 +411,7 @@ for (const [city, js] of empCities) {
 <h2>Vanlige spørsmål</h2>${faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}
 <p class="meta">Spørsmål før du legger ut? Skriv til <a href="mailto:havn.careerhub@gmail.com">havn.careerhub@gmail.com</a>.</p>`;
   const jsonld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
-  await put(`/arbeidsgiver/${slug(city)}/`, page({ title: `Rekruttere i ${city}: legg ut stilling`, description: `Legg ut stilling i ${city} på Havn. Annonsen viser lønn, gratis standardannonse i lanseringen, priser i kr uten mva.`, canonical: `${SITE}/arbeidsgiver/${slug(city)}/`, body, jsonld }));
-  urls.push(`${SITE}/arbeidsgiver/${slug(city)}/`);
+  await put(`/arbeidsgiver/${slug(city)}/`, page({ title: `Rekruttere i ${city}: legg ut stilling`, description: `Legg ut stilling i ${city} på Havn. Annonsen viser lønn, gratis standardannonse i lanseringen, priser i kr uten mva.`, noindex: true, canonical: `${SITE}/arbeidsgiver/${slug(city)}/`, body, jsonld }));
 }
 {
   const faq = empFaq("Norge");
@@ -459,7 +460,7 @@ await writeFile("jobs-sample.json", JSON.stringify(live.slice().sort((a, b) => (
 urls.push(`${SITE}/privacy.html`);
 
 const lastmod = new Date().toISOString().slice(0, 10);
-await writeFile("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${u}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+await writeFile("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.filter((u) => !thin.has(u)).map((u) => `<url><loc>${u}</loc><lastmod>${lastmod}</lastmod></url>`).join("\n")}\n</urlset>\n`);
 
 // health: newest NAV ad should be recent
 const nav = live.filter((j) => j.source === "nav");
