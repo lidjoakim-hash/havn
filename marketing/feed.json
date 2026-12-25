@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@e16e5f7c05f8f64acb9917994050ab377b07a45b",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@664088d74989901a3a226110a00fdbe613072554",
  "days": [
+  {
+   "date": "2026-12-25",
+   "theme": "oslo",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Nye jobber i Oslo 🌿\n\n• Bli gruppeunderviser i matte på Skøyen – Gimle Privatundervisning AS (360 kr/t)\n• Norges fremste fagmiljø innen vann og avløp søker elektriker – Oslo kommune, Vann- og avløpset… (592 700–702 200 kr/år)\n• Et vikariat - seksjonering og delesaker – Plan- og bygningsetaten, avdeli… (677 500–702 200 kr/år)\n• PhD Research Fellowship in Law – University of Oslo (575 000 kr/år)\n• Rådgiver - læringsdesign og pedagogisk støtte – OsloMet - storbyuniversitetet (573 000–680 000 kr/år)\n\n1292 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn",
+      "en": "New jobs in Oslo 🌿\n\n• Bli gruppeunderviser i matte på Skøyen – Gimle Privatundervisning AS (360 kr/h)\n• Norges fremste fagmiljø innen vann og avløp søker elektriker – Oslo kommune, Vann- og avløpset… (592 700–702 200 kr/yr)\n• Et vikariat - seksjonering og delesaker – Plan- og bygningsetaten, avdeli… (677 500–702 200 kr/yr)\n• PhD Research Fellowship in Law – University of Oslo (575 000 kr/yr)\n• Rådgiver - læringsdesign og pedagogisk støtte – OsloMet - storbyuniversitetet (573 000–680 000 kr/yr)\n\n1292 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Nye jobber i Oslo 🌿 1292 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
+      "en": "New jobs in Oslo 🌿 1292 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-24",
    "theme": "pay",
@@ -289,57 +319,6 @@
      },
      "lang": "en",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "theme": "stavanger",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Nye jobber i Stavanger-regionen 🌿\n\n• Servicemedarbeidere innen renhold – Stavanger og Bryne – Cares AS (247–261 kr/t)\n• Blikkenslagere til Stavanger 2027 – ALL10 AS (290 kr/t)\n• Kopier - Har du lyst å bygge karriere, og tjene veldig godt… – ABMARKETING AS (42 000 kr/mnd)\n• Ingeniør i elkraftteknikk – Universitetet i Stavanger (600 000–780 000 kr/år)\n• Rådgiver velferd og sosiale tjenester – Helse og velferd, Stavanger kom…\n\n324 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#stavanger #sandnes #rogaland #ledigstilling #jobb #havn",
-      "en": "New jobs around Stavanger 🌿\n\n• Servicemedarbeidere innen renhold – Stavanger og Bryne – Cares AS (247–261 kr/h)\n• Blikkenslagere til Stavanger 2027 – ALL10 AS (290 kr/h)\n• Kopier - Har du lyst å bygge karriere, og tjene veldig godt… – ABMARKETING AS (42 000 kr/mo)\n• Ingeniør i elkraftteknikk – Universitetet i Stavanger (600 000–780 000 kr/yr)\n• Rådgiver velferd og sosiale tjenester – Helse og velferd, Stavanger kom…\n\n324 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#stavanger #sandnes #rogaland #ledigstilling #jobb #havn"
-     },
-     "lang": "no"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Nye jobber i Stavanger-regionen 🌿 324 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #stavanger #sandnes #rogaland #ledigstilling #jobb #havn",
-      "en": "New jobs around Stavanger 🌿 324 open jobs right now. See them all and apply directly with the employer – link in bio. #stavanger #sandnes #rogaland #ledigstilling #jobb #havn"
-     },
-     "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    },
-    {
-     "type": "linkedin",
-     "label": "LinkedIn post (employers)",
-     "time": "Monday 08:00",
-     "file": "linkedin.jpg",
-     "lang": "en",
-     "captions": {
-      "en": "Hiring in Norway this week: 2 123 new jobs from 1 537 companies.\n\nOnly 4% of ads say what the job pays. Candidates skip ads without pay – and the ones that show it get better-matched applicants.\n\nOn Havn, standard job posts are free, and the first 25 companies get a Featured post free for 30 days. Reply here or DM me.\n\nhttps://havncareerhub.com\n#recruiting #hiring #norway #jobs",
-      "no": "Ansettelser i Norge denne uken: 2 123 nye stillinger fra 1 537 bedrifter.\n\nBare 4 % av annonsene oppgir lønn. Annonser med lønn får søkere som passer bedre.\n\nPå Havn er vanlige stillingsannonser gratis, og de 25 første bedriftene får en fremhevet annonse gratis i 30 dager. Send meg en melding.\n\nhttps://havncareerhub.com\n#rekruttering #jobb #norge"
-     }
-    },
-    {
-     "type": "newsletter",
-     "label": "Weekly email newsletter",
-     "time": "Monday 07:30",
-     "file": "newsletter.html",
-     "lang": "no",
-     "captions": {
-      "no": "Emne: 2 123 nye jobber denne uken – ukens utvalg fra Havn"
-     }
     }
    ]
   }
