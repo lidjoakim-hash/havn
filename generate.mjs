@@ -146,11 +146,11 @@ function fitDesc(d, lang) {
   if (d.length > 160) { const cut = d.slice(0, 157); const i = cut.lastIndexOf(" "); d = cut.slice(0, i > 100 ? i : 157).replace(/[ ,.;:–-]+$/, "") + "…"; }
   return d;
 }
-function page({ title, description, canonical, body, jsonld, lang = "nb", alternates = null }) {
+function page({ title, description, canonical, body, jsonld, lang = "nb", alternates = null, noindex = false }) {
   const u = UI[lang] || UI.nb;
   title = fitTitle(title, lang); description = fitDesc(description, lang);
   return `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(title)}</title><link rel="icon" href="${SITE}/icons/favicon-32.png"><link rel="apple-touch-icon" href="${SITE}/icons/apple-touch-icon.png"><link rel="manifest" href="${SITE}/manifest.webmanifest"><meta name="theme-color" content="#F6F1E7"><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(canonical)}">
+<title>${esc(title)}</title>${noindex ? `<meta name="robots" content="noindex,follow">` : ""}<link rel="icon" href="${SITE}/icons/favicon-32.png"><link rel="apple-touch-icon" href="${SITE}/icons/apple-touch-icon.png"><link rel="manifest" href="${SITE}/manifest.webmanifest"><meta name="theme-color" content="#F6F1E7"><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(canonical)}">
 ${alternates ? Object.entries(alternates).map(([l, h]) => `<link rel="alternate" hreflang="${l}" href="${h}">`).join("") : ""}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(canonical)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Havn"><meta property="og:image" content="${SITE}/og-image.png"><meta name="twitter:card" content="summary_large_image">
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, "\\u003c")}</script>` : ""}
@@ -209,7 +209,8 @@ ${j.workplace === "remote" ? `<p class="meta">Hvem kan søke: ${esc(WHO[j.remote
 ${j.source === "jobtech" && j.sourceUrl ? `<p class="meta">Annonsen kommer fra Arbetsförmedlingens åpne data (JobTech). <a href="${esc(j.sourceUrl)}" rel="nofollow noopener" target="_blank">Se original annonse</a></p>` : ""}${j.source === "ats" ? `<p class="meta">Jobben er hentet fra ${esc(j.company)} sin egen karriereside. Du søker direkte hos arbeidsgiveren.</p>` : ""}
 ${liveScript(j)}${isNav && j.sourceUrl ? `<p class="meta">Annonsen kommer fra NAVs offentlige stillingsdatabase. <a href="${esc(j.sourceUrl)}" rel="nofollow noopener" target="_blank">Se original annonse på arbeidsplassen.no</a></p>` : ""}`;
   const description = `${j.title} hos ${j.company}${where ? " i " + where : ""}. ${pay ? "Lønn: " + pay + ". " : ""}${descText.replace(/\s+/g, " ").slice(0, 120)}`;
-  return page({ title: `${j.title} – ${j.company}${j.location ? " – " + j.location : ""} | Havn`, description, canonical, body, jsonld });
+  // NAV ads are copies of arbeidsplassen.no: the page works for people, but is not offered to search engines as our own content.
+  return page({ title: `${j.title} – ${j.company}${j.location ? " – " + j.location : ""} | Havn`, description, canonical, body, jsonld, noindex: isNav });
 }
 
 // Job pages are rebuilt hourly; this small check hides the apply button at once if the ad was closed since then.
@@ -336,7 +337,7 @@ const rebuild = process.env.FULL === "1"; // only on request, to keep the reposi
 const need = live.filter((j) => rebuild || !existing.has(j.id));
 const texts = await fetchTexts(need.filter((j) => j.hasText).map((j) => j.id));
 for (const j of need) { const t = texts.get(j.id); if (t) Object.assign(j, { description: t.description, requirements: t.requirements, benefits: t.benefits }); if (!j.description) j.description = j.summary || ""; await put(`/job/${j.id}/`, jobPage(j)); }
-for (const j of live) urls.push(`${SITE}/job/${j.id}/`);
+for (const j of live) if (j.source !== "nav") urls.push(`${SITE}/job/${j.id}/`);
 console.log(`Job pages: ${need.length} written, ${existing.size} existed`);
 
 const byCat = {}, byCity = {};
@@ -345,12 +346,14 @@ for (const j of live) {
   const c = normCity(j); if (c) (byCity[c] ||= []).push(j);
 }
 const nameOfCat = (c) => CAT_NO[c] || c;
+const MIN_CITY = 10, MIN_COMBO = 15;
 const TOPICS = [
   { key: "deltid", name: "Deltidsjobber", h1: "Deltidsjobber i Norge", test: (j) => j.country === "Norway" && j.jobType === "Part-time", intro: "Deltidsstillinger i Norge fra NAV og arbeidsgivere, for deg som vil jobbe ved siden av studier, familie eller en annen jobb.", city: (c) => `Deltidsjobber i ${c}` },
   { key: "sesongjobb", name: "Sesongjobber og ekstrahjelp", h1: "Sesongjobber og ekstrahjelp i Norge", test: (j) => j.country === "Norway" && (j.jobType === "Seasonal" || /(sesong|julehjelp|sommerjobb|ekstrahjelp)/i.test(j.title || "")), intro: "Sesongjobber, sommerjobber, julehjelp og ekstrahjelp i Norge.", city: (c) => `Sesongjobber og ekstrahjelp i ${c}` },
   { key: "uten-erfaring", name: "Jobber uten krav til erfaring", h1: "Jobber uten krav til erfaring i Norge", test: (j) => j.country === "Norway" && j.noExperience, intro: "Stillinger i Norge der du kan begynne uten tidligere erfaring: opplæring gis, eller annonsen ber om nyutdannede og nybegynnere.", city: (c) => `Jobber uten erfaring i ${c}` },
   { key: "fjernarbeid", name: "Fjernjobber og hjemmekontor", h1: "Fjernjobber og hjemmekontor", test: (j) => j.workplace === "remote", intro: "Jobber du kan gjøre helt eller delvis på avstand, fra Norge, Norden og resten av Europa.", city: null },
 ];
+// Only list pages with enough jobs to be useful on their own (many near-empty pages count against the whole site).
 const catPages = [], cityPages = [];
 const popular = []; // links for the all-jobs page
 for (const [cat, js] of Object.entries(byCat)) {
@@ -362,7 +365,7 @@ for (const t of TOPICS) {
   if (js.length < 5) continue;
   const cityLinks = [];
   const byC = {}; for (const j of js) { const c = normCity(j); if (c) (byC[c] ||= []).push(j); }
-  if (t.city) for (const [c, cj] of Object.entries(byC).sort((a, b) => b[1].length - a[1].length)) if (cj.length >= 5) {
+  if (t.city) for (const [c, cj] of Object.entries(byC).sort((a, b) => b[1].length - a[1].length)) if (cj.length >= MIN_COMBO) {
     await put(`/by/${slug(c)}/${t.key}/`, landing({ title: t.city(c), h1: t.city(c), desc: `${cj.length} ${t.name.toLowerCase()} i ${c} på Havn. Lønn vises når den er oppgitt.`, intro: `${t.name} i ${c}. ${payLine(cj, "nb")}`.trim(), path: `/by/${slug(c)}/${t.key}/`, jobs: cj, crumbs: [["Alle jobber", "/jobs/"], [`Jobber i ${c}`, `/by/${slug(c)}/`]] }));
     urls.push(`${SITE}/by/${slug(c)}/${t.key}/`); cityLinks.push([c, `/by/${slug(c)}/${t.key}/`, cj.length]);
   }
@@ -371,9 +374,9 @@ for (const t of TOPICS) {
   urls.push(`${SITE}/jobs/${t.key}/`); popular.push([t.name, `/jobs/${t.key}/`, js.length]);
 }
 // Norwegian cities from 3 jobs; other countries only for clean city names with 10+ jobs (location strings from some feeds are messy)
-const cities = Object.entries(byCity).filter(([c, js]) => (js.filter((j) => j.country === "Norway").length >= js.length / 2 && js.length >= 3) || (js.length >= 10 && !/[,/(]|\d|anywhere|remote|office|worldwide|europe/i.test(c))).sort((a, b) => b[1].length - a[1].length);
+const cities = Object.entries(byCity).filter(([c, js]) => (js.filter((j) => j.country === "Norway").length >= js.length / 2 && js.length >= MIN_CITY) || (js.length >= 10 && !/[,/(]|\d|anywhere|remote|office|worldwide|europe/i.test(c))).sort((a, b) => b[1].length - a[1].length);
 for (const [city, js] of cities) {
-  const cats = Object.entries(byCat).map(([c]) => [c, js.filter((j) => j.category === c)]).filter(([, cj]) => cj.length >= 8).sort((a, b) => b[1].length - a[1].length);
+  const cats = Object.entries(byCat).map(([c]) => [c, js.filter((j) => j.category === c)]).filter(([, cj]) => cj.length >= MIN_COMBO).sort((a, b) => b[1].length - a[1].length);
   for (const [cat, cj] of cats) {
     await put(`/by/${slug(city)}/${slug(cat)}/`, landing({ title: `${nameOfCat(cat)} – ledige jobber i ${city}`, h1: `${nameOfCat(cat)} i ${city}`, desc: `${cj.length} ledige stillinger innen ${nameOfCat(cat).toLowerCase()} i ${city}. Lønn vises når den er oppgitt.`, intro: `Ledige stillinger innen ${nameOfCat(cat).toLowerCase()} i ${city}. ${payLine(cj, "nb")}`.trim(), path: `/by/${slug(city)}/${slug(cat)}/`, jobs: cj, crumbs: [["Alle jobber", "/jobs/"], [`Jobber i ${city}`, `/by/${slug(city)}/`]] }));
     urls.push(`${SITE}/by/${slug(city)}/${slug(cat)}/`);
@@ -381,7 +384,7 @@ for (const [city, js] of cities) {
   const intlN = js.filter((j) => intlJob(j)).length;
   const top = topCats(js).map(([c, n]) => `${nameOfCat(c).toLowerCase()} (${n})`).join(", ");
   const intro = `${js.length} ledige jobber i ${city} akkurat nå, fra NAV og arbeidsgivere, oppdatert flere ganger om dagen.${top ? ` Flest innen ${top}.` : ""} ${payLine(js, "nb")}${intlN >= 3 ? ` ${intlN} av jobbene passer for deg som ikke snakker norsk.` : ""} Lønn vises når arbeidsgiveren har oppgitt den. Vi gjetter aldri.`.replace(/\s+/g, " ").trim();
-  const topicLinks = TOPICS.filter((t) => t.city).map((t) => [t, js.filter(t.test)]).filter(([, tj]) => tj.length >= 5).map(([t, tj]) => [t.city(city), `/by/${slug(city)}/${t.key}/`, tj.length]);
+  const topicLinks = TOPICS.filter((t) => t.city).map((t) => [t, js.filter(t.test)]).filter(([, tj]) => tj.length >= MIN_COMBO).map(([t, tj]) => [t.city(city), `/by/${slug(city)}/${t.key}/`, tj.length]);
   const sec = `${cats.length ? `<h2>Etter fagfelt i ${esc(city)}</h2>${linkList(cats.map(([c, cj]) => [`${nameOfCat(c)} i ${city}`, `/by/${slug(city)}/${slug(c)}/`, cj.length]))}` : ""}${topicLinks.length ? `<h2>Andre søk i ${esc(city)}</h2>${linkList(topicLinks)}` : ""}<h2>Andre byer</h2>${linkList(cities.filter(([c, cj]) => c !== city && cj.filter((j) => j.country === "Norway").length >= cj.length / 2).slice(0, 14).map(([c, cj]) => [`Jobber i ${c}`, `/by/${slug(c)}/`, cj.length]))}`;
   await put(`/by/${slug(city)}/`, landing({ title: `Ledige jobber i ${city} (${js.length})`, h1: `Ledige jobber i ${city}`, desc: `${js.length} ledige jobber i ${city}. Lønn vises når den er oppgitt. Oppdatert flere ganger om dagen. Gratis for jobbsøkere.`, intro, path: `/by/${slug(city)}/`, jobs: js, crumbs: [["Alle jobber", "/jobs/"]], sections: sec }));
   urls.push(`${SITE}/by/${slug(city)}/`);
