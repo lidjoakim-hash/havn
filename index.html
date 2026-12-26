@@ -465,6 +465,9 @@ body:has(#v-job:not([hidden]) .mbar){padding-bottom:84px}body:has(#v-job:not([hi
 .board>div:not(.filters){display:flex;flex-direction:column}
 #recentBox{order:9;margin-top:20px}
 #alertPanel{margin-top:22px}
+/* hold the space while jobs load, so nothing jumps */
+#chips:empty{min-height:36px}#jobList:empty,#jobList .loading{min-height:1200px}
+@media (max-width:430px){header.bar{min-height:156px}}
 .job .tags .tag:nth-child(n+4){display:none}
 .job .pay .amt.est+.conv{display:none}
 /* phones: jobs visible on the first screen */
@@ -518,7 +521,7 @@ body:has(#v-job:not([hidden]) .mbar){padding-bottom:84px}body:has(#v-job:not([hi
         </select>
         <button class="btn btn-primary" type="submit" data-i18n="search.btn">Search</button>
       </form>
-      <div class="ai-row" id="aiSearchRow" hidden>
+      <div class="ai-row" id="aiSearchRow">
         <button class="btn btn-ai btn-sm" type="button" data-act="ai-search"><svg class="spark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></svg><span data-i18n="ai.search">Search with AI</span></button>
         <span class="muted" data-i18n="ai.try">Try: "customer support in Stavanger, at least 450 000 kr"</span>
         <span id="aiSearchMsg" class="muted"></span>
@@ -527,7 +530,7 @@ body:has(#v-job:not([hidden]) .mbar){padding-bottom:84px}body:has(#v-job:not([hi
     </div>
     <div class="wrap board">
       <aside class="filters" aria-label="Filters">
-        <details class="fdet" id="filterDetails" open><summary data-i18n="filters">Filters</summary><div class="fdet-body">
+        <details class="fdet" id="filterDetails"><summary data-i18n="filters">Filters</summary><div class="fdet-body">
         <div class="field"><label for="fWork" data-i18n="f.work">Workplace</label>
           <select id="fWork"><option value="" data-i18n="any">Any</option><option value="remote" data-i18n="remote">Remote</option><option value="hybrid" data-i18n="hybrid">Hybrid</option><option value="onsite" data-i18n="onsite">On-site</option></select></div>
         <div class="field"><label for="fCat" data-i18n="f.cat">Category</label><select id="fCat"><option value="" data-i18n="allcats">All categories</option></select></div>
@@ -554,11 +557,6 @@ body:has(#v-job:not([hidden]) .mbar){padding-bottom:84px}body:has(#v-job:not([hi
           <div class="row" style="margin-top:8px"><button class="btn btn-ai btn-sm" type="button" data-act="match" data-i18n="cv.btn">Score jobs</button><span class="muted" id="matchMsg" style="font-size:13px"></span></div>
         </div>
         </div></details>
-        <div class="panel" id="alertPanel">
-          <div class="flabel" data-i18n="dg.title">WEEKLY DIGEST</div>
-          <p style="margin:6px 0 10px;font-size:14px" data-i18n="dg.text">Get the best new jobs that match your search, once a week.</p>
-          <button class="btn btn-accent btn-sm" type="button" data-act="digest" data-i18n="dg.btn">Get the digest</button>
-        </div>
       </aside>
       <div style="min-width:0">
         <div id="recentBox"></div>
@@ -566,6 +564,11 @@ body:has(#v-job:not([hidden]) .mbar){padding-bottom:84px}body:has(#v-job:not([hi
         <div class="results-head"><h2 id="resultsTitle">Open jobs</h2><span class="muted" id="resultsMeta"></span></div>
         <div class="list" id="jobList" aria-live="polite"></div>
         <div id="moreBox" style="margin-top:14px;text-align:center"></div>
+        <div class="panel" id="alertPanel">
+          <div class="flabel" data-i18n="dg.title">WEEKLY DIGEST</div>
+          <p style="margin:6px 0 10px;font-size:14px" data-i18n="dg.text">Get the best new jobs that match your search, once a week.</p>
+          <button class="btn btn-accent btn-sm" type="button" data-act="digest" data-i18n="dg.btn">Get the digest</button>
+        </div>
       </div>
     </div>
   </section>
@@ -1006,7 +1009,7 @@ function renderRecent(){
 }
 function renderBoard(){
   const f=readFilters();store("havn.filters",f);renderChips();const list=$("#jobList");const more=$("#moreBox");more.innerHTML="";
-  if(!S.jobsLoaded){list.innerHTML=`<div class="empty">${ART.sleep}<h3>${esc(t("loading"))}</h3></div>`;$("#resultsMeta").textContent="";return}
+  if(!S.jobsLoaded){list.innerHTML=`<div class="empty loading">${ART.sleep}<h3>${esc(t("loading"))}</h3></div>`;$("#resultsMeta").textContent="";return}
   const live=S.jobs.filter(isLive);const res=sortJobs(live.filter(j=>matches(j,f)),f.sort);
   renderMarket(live);renderRecent();
   $("#resultsTitle").textContent=f.q?t("res.q",{q:f.q}):t("res.title");
