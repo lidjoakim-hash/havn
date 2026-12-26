@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "theme": "noexp",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Jobber du kan søke uten mye erfaring 🌿\n\n• Tilkallingsvikarer – Sør-Tromsøya sykehjem, Tromsø k… (418 600–515 800 kr/år)\n• Deltidsmedarbeider i engasjement – Forsyningssikkerhet og b… – Direktoratet for medisinske pro… (297 kr/t)\n• Tilkallingsvikar barnehage – Hallset barnehager, Trondheim k…\n• Assistent – Gjørtlervegen barnehage, Trondh…\n• Kokk deltid / ekstrahjelp - Chef part time / extra – Hereford & Friends Steakhouse S…\n\n1022 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+        "en": "Jobs for getting started 🌿\n\n• Tilkallingsvikarer – Sør-Tromsøya sykehjem, Tromsø k… (418 600–515 800 kr/yr)\n• Deltidsmedarbeider i engasjement – Forsyningssikkerhet og b… – Direktoratet for medisinske pro… (297 kr/h)\n• Tilkallingsvikar barnehage – Hallset barnehager, Trondheim k…\n• Assistent – Gjørtlervegen barnehage, Trondh…\n• Kokk deltid / ekstrahjelp - Chef part time / extra – Hereford & Friends Steakhouse S…\n\n1022 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Jobber du kan søke uten mye erfaring 🌿 1022 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+        "en": "Jobs for getting started 🌿 1022 open jobs right now. See them all and apply directly with the employer – link in bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}

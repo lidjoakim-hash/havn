@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-18",
+  "theme": "oslo",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Nye jobber i Oslo 🌿\n\n• Gaustadsnippen barnehage søker pedagogisk leder – Gaustadsnippen barnehage (620 544–745 400 kr/år)\n• Barnehagemedarbeider VIKARIAT 60% – Brobekk barnehage, Oslo kommune… (520 350–576 000 kr/år)\n• Bli med oss å utvikle merverdiavgift som fagområde – Juridisk avdeling, Skattedirekt… (900 000–1 100 000 kr/år)\n• Vil du være læringsdesigner i Statped? – Avdeling Læringsressurser, Stat… (700 000–760 000 kr/år)\n• Trygghet gjennom natten – bli våken nattevakt hos oss! – Frydenberg ungdomstiltak, Barne… (576 000–677 500 kr/år)\n\n1253 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn",
+        "en": "New jobs in Oslo 🌿\n\n• Gaustadsnippen barnehage søker pedagogisk leder – Gaustadsnippen barnehage (620 544–745 400 kr/yr)\n• Barnehagemedarbeider VIKARIAT 60% – Brobekk barnehage, Oslo kommune… (520 350–576 000 kr/yr)\n• Bli med oss å utvikle merverdiavgift som fagområde – Juridisk avdeling, Skattedirekt… (900 000–1 100 000 kr/yr)\n• Vil du være læringsdesigner i Statped? – Avdeling Læringsressurser, Stat… (700 000–760 000 kr/yr)\n• Trygghet gjennom natten – bli våken nattevakt hos oss! – Frydenberg ungdomstiltak, Barne… (576 000–677 500 kr/yr)\n\n1253 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Nye jobber i Oslo 🌿 1253 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
+        "en": "New jobs in Oslo 🌿 1253 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-24",
+  "theme": "pay",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Jobber der lønnen står i annonsen 🌿\n\n• Bli gruppeunderviser i matte på Skøyen – Gimle Privatundervisning AS (360 kr/t)\n• Norges fremste fagmiljø innen vann og avløp søker elektriker – Oslo kommune, Vann- og avløpset… (592 700–702 200 kr/år)\n• Et vikariat - seksjonering og delesaker – Plan- og bygningsetaten, avdeli… (677 500–702 200 kr/år)\n• Temporary Research Position - Robotics in Forestry – Norwegian Institute of Bioecono… (635 000–850 000 kr/år)\n• PhD Research Fellowship in Law – University of Oslo (575 000 kr/år)\n\n295 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#lønn #ledigstilling #jobb #norge #havn",
+        "en": "Jobs that show the pay 🌿\n\n• Bli gruppeunderviser i matte på Skøyen – Gimle Privatundervisning AS (360 kr/h)\n• Norges fremste fagmiljø innen vann og avløp søker elektriker – Oslo kommune, Vann- og avløpset… (592 700–702 200 kr/yr)\n• Et vikariat - seksjonering og delesaker – Plan- og bygningsetaten, avdeli… (677 500–702 200 kr/yr)\n• Temporary Research Position - Robotics in Forestry – Norwegian Institute of Bioecono… (635 000–850 000 kr/yr)\n• PhD Research Fellowship in Law – University of Oslo (575 000 kr/yr)\n\n295 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#lønn #ledigstilling #jobb #norge #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Jobber der lønnen står i annonsen 🌿 295 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #lønn #ledigstilling #jobb #norge #havn",
+        "en": "Jobs that show the pay 🌿 295 open jobs right now. See them all and apply directly with the employer – link in bio. #lønn #ledigstilling #jobb #norge #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "theme": "noexp",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Jobber du kan søke uten mye erfaring 🌿\n\n• Sommerstudent elektro – Bergen Sommeren 2027 – Sweco Norge\n• Vi søker fremoverlent butikksjef til REMA 1000 Spillum – REMA 1000 SPILLUM\n• Erfarne hotellrenholdere til gruppeskift i Kvam – Fjellfix Trysil As\n• Tilkallingsvikarer – Klæbu helse- og velferdssenter,…\n• Vi søker Butikkmedarbeider, ekstrahjelp til REMA 1000 Kvalø… – REMA 1000 Kvaløya\n\n885 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+        "en": "Jobs for getting started 🌿\n\n• Sommerstudent elektro – Bergen Sommeren 2027 – Sweco Norge\n• Vi søker fremoverlent butikksjef til REMA 1000 Spillum – REMA 1000 SPILLUM\n• Erfarne hotellrenholdere til gruppeskift i Kvam – Fjellfix Trysil As\n• Tilkallingsvikarer – Klæbu helse- og velferdssenter,…\n• Vi søker Butikkmedarbeider, ekstrahjelp til REMA 1000 Kvalø… – REMA 1000 Kvaløya\n\n885 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Jobber du kan søke uten mye erfaring 🌿 885 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn",
+        "en": "Jobs for getting started 🌿 885 open jobs right now. See them all and apply directly with the employer – link in bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-20",
+  "theme": "bergen",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Nye jobber i Bergen 🌿\n\n• Er du sulten på å tjene penger? – ABMARKETING AS (56 000 kr/mnd)\n• Vernepleier/sykepleier søkes til Stoltzen bosenter – Behandling, bo- og ressursveile…\n• Vizir søker: Kandidat innen Tech Strategy - IT strategirådg… – Vizir As\n• Miljøterapeut i 100% vikariat – avlastningsbolig med 7/14-t… – Aberia Omsorg & Assistanse AS\n• PhD position in Electrocatalysis and Bicarbonate Electrolys… – NORCE Research AS\n\n287 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
+        "en": "New jobs in Bergen 🌿\n\n• Er du sulten på å tjene penger? – ABMARKETING AS (56 000 kr/mo)\n• Vernepleier/sykepleier søkes til Stoltzen bosenter – Behandling, bo- og ressursveile…\n• Vizir søker: Kandidat innen Tech Strategy - IT strategirådg… – Vizir As\n• Miljøterapeut i 100% vikariat – avlastningsbolig med 7/14-t… – Aberia Omsorg & Assistanse AS\n• PhD position in Electrocatalysis and Bicarbonate Electrolys… – NORCE Research AS\n\n287 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Nye jobber i Bergen 🌿 287 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
+        "en": "New jobs in Bergen 🌿 287 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}
