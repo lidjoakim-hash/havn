@@ -17,12 +17,16 @@ const { enrichPay, estimateAny, noExperienceOf } = new Function(`${await readFil
 await mkdir(DIR, { recursive: true });
 
 // pages of 500 with retries: the database cancels slow statements (timeout), so keep each request small
-async function getAll(path, size = 500) {
+// byId: page with "id greater than the last one" (path must end with order=id). A full read with row offsets
+// makes the database re-walk every earlier row on each page, and the later pages hit the statement timeout.
+async function getAll(path, size = 500, byId = false) {
   const out = [];
+  let last = null;
   for (let from = 0; ; from += size) {
+    const url = byId ? `${path}&limit=${size}${last === null ? "" : `&id=gt.${encodeURIComponent(last)}`}` : path;
     let res, err = "";
     for (let tries = 0; tries < 4; tries++) {
-      res = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, { headers: { ...H, Range: `${from}-${from + size - 1}`, "Range-Unit": "items" } });
+      res = await fetch(`${SUPABASE_URL}/rest/v1/${url}`, { headers: byId ? H : { ...H, Range: `${from}-${from + size - 1}`, "Range-Unit": "items" } });
       if (res.ok) break;
       err = await res.text();
       if (res.status < 500) break;
@@ -31,6 +35,7 @@ async function getAll(path, size = 500) {
     if (!res.ok) throw new Error(`Supabase ${res.status}: ${err}`);
     const rows = await res.json(); out.push(...rows);
     if (rows.length < size) break;
+    if (byId) last = rows[rows.length - 1].id;
   }
   return out;
 }
@@ -55,12 +60,12 @@ if (!full) {
   for (const d of del) raw.delete(d.id);
 }
 // incremental runs sort by updated_at so the database can use its updated_at index (sorting by id timed out)
-const changed = await getAll(`docs?collection=eq.jobs&select=id,data${full ? "&order=id" : `&updated_at=gt.${encodeURIComponent(since)}&order=updated_at.asc,id.asc`}`);
+const changed = await getAll(`docs?collection=eq.jobs&select=id,data${full ? "&order=id" : `&updated_at=gt.${encodeURIComponent(since)}&order=updated_at.asc,id.asc`}`, 500, full);
 // full ad texts (split off into "jobtext" for most sources) so every ad can be checked for discriminatory wording
 // (looked up by id: jobtext has no updated_at index, and a filtered scan times out on the database)
 const texts = new Map();
 try {
-  if (full) { for (const r of await getAll(`docs?collection=eq.jobtext&select=id,data&order=id`)) texts.set(r.id, r.data || {}); }
+  if (full) { for (const r of await getAll(`docs?collection=eq.jobtext&select=id,data&order=id`, 500, true)) texts.set(r.id, r.data || {}); }
   else {
     // only NEW jobs need their ad text fetched for the wording check; jobs already in the index keep their earlier result (saves most of the database egress)
     const ids = changed.filter((r) => r.data && r.data.hasText && !prev.has(r.id)).map((r) => r.id);
