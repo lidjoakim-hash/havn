@@ -1,6 +1,57 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@efa1dd715f2ba243d2dd64d6991be33846d717fb",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@d07ba9b2ad7d212df99b37c698c07cae21230b2b",
  "days": [
+  {
+   "date": "2026-12-28",
+   "theme": "stavanger",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Nye jobber i Stavanger-regionen 🌿\n\n• Har du lyst å bygge karriere, og tjene veldig godt samtidig? – ABMARKETING AS (42 000 kr/mnd)\n• Stipendiat i materialelektrokjemi – Universitetet i Stavanger\n• Software Engineer – Front of House | MUNU, Stavanger – MUNU AS\n\n323 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#stavanger #sandnes #rogaland #ledigstilling #jobb #havn",
+      "en": "New jobs around Stavanger 🌿\n\n• Har du lyst å bygge karriere, og tjene veldig godt samtidig? – ABMARKETING AS (42 000 kr/mo)\n• Stipendiat i materialelektrokjemi – Universitetet i Stavanger\n• Software Engineer – Front of House | MUNU, Stavanger – MUNU AS\n\n323 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#stavanger #sandnes #rogaland #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Nye jobber i Stavanger-regionen 🌿 323 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #stavanger #sandnes #rogaland #ledigstilling #jobb #havn",
+      "en": "New jobs around Stavanger 🌿 323 open jobs right now. See them all and apply directly with the employer – link in bio. #stavanger #sandnes #rogaland #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    },
+    {
+     "type": "linkedin",
+     "label": "LinkedIn post (employers)",
+     "time": "Monday 08:00",
+     "file": "linkedin.jpg",
+     "lang": "en",
+     "captions": {
+      "en": "Hiring in Norway this week: 1 293 new jobs from 936 companies.\n\nOnly 4% of ads say what the job pays. Candidates skip ads without pay – and the ones that show it get better-matched applicants.\n\nOn Havn, standard job posts are free, and the first 25 companies get a Featured post free for 30 days. Reply here or DM me.\n\nhttps://havncareerhub.com\n#recruiting #hiring #norway #jobs",
+      "no": "Ansettelser i Norge denne uken: 1 293 nye stillinger fra 936 bedrifter.\n\nBare 4 % av annonsene oppgir lønn. Annonser med lønn får søkere som passer bedre.\n\nPå Havn er vanlige stillingsannonser gratis, og de 25 første bedriftene får en fremhevet annonse gratis i 30 dager. Send meg en melding.\n\nhttps://havncareerhub.com\n#rekruttering #jobb #norge"
+     }
+    },
+    {
+     "type": "newsletter",
+     "label": "Weekly email newsletter",
+     "time": "Monday 07:30",
+     "file": "newsletter.html",
+     "lang": "no",
+     "captions": {
+      "no": "Emne: 1 293 nye jobber denne uken – ukens utvalg fra Havn"
+     }
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "theme": "bergen",
@@ -286,36 +337,6 @@
      "captions": {
       "no": "Jobber du kan søke uten mye erfaring 🌿 1022 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn",
       "en": "Jobs for getting started 🌿 1022 open jobs right now. See them all and apply directly with the employer – link in bio. #deltidsjobb #studentjobb #ledigstilling #jobb #havn"
-     },
-     "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "theme": "oslo",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Nye jobber i Oslo 🌿\n\n• Gaustadsnippen barnehage søker pedagogisk leder – Gaustadsnippen barnehage (620 544–745 400 kr/år)\n• Barnehagemedarbeider VIKARIAT 60% – Brobekk barnehage, Oslo kommune… (520 350–576 000 kr/år)\n• Bli med oss å utvikle merverdiavgift som fagområde – Juridisk avdeling, Skattedirekt… (900 000–1 100 000 kr/år)\n• Vil du være læringsdesigner i Statped? – Avdeling Læringsressurser, Stat… (700 000–760 000 kr/år)\n• Trygghet gjennom natten – bli våken nattevakt hos oss! – Frydenberg ungdomstiltak, Barne… (576 000–677 500 kr/år)\n\n1253 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn",
-      "en": "New jobs in Oslo 🌿\n\n• Gaustadsnippen barnehage søker pedagogisk leder – Gaustadsnippen barnehage (620 544–745 400 kr/yr)\n• Barnehagemedarbeider VIKARIAT 60% – Brobekk barnehage, Oslo kommune… (520 350–576 000 kr/yr)\n• Bli med oss å utvikle merverdiavgift som fagområde – Juridisk avdeling, Skattedirekt… (900 000–1 100 000 kr/yr)\n• Vil du være læringsdesigner i Statped? – Avdeling Læringsressurser, Stat… (700 000–760 000 kr/yr)\n• Trygghet gjennom natten – bli våken nattevakt hos oss! – Frydenberg ungdomstiltak, Barne… (576 000–677 500 kr/yr)\n\n1253 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn"
-     },
-     "lang": "no"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Nye jobber i Oslo 🌿 1253 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
-      "en": "New jobs in Oslo 🌿 1253 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
      },
      "lang": "no",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
