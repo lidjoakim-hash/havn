@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@3c8e397f709471d378e77cb396d2537db1cfe901",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@28ebe3b1bced05bfd16e81b68b3da6e48cf8519d",
  "days": [
+  {
+   "date": "2026-12-30",
+   "theme": "remote",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Fjernjobber du kan ta hjemmefra 🌿\n\n• Regional HR Business Partner – EMEA – Securitas\n• Strategic Account Executive, Defence - Nordics & Baltics – Axon\n• Global Head of Quality & Regulatory Affairs Oral Health – Orkla\n\n3 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#remotejobs #remotework #workfromhome #europejobs #havn",
+      "en": "Remote jobs you can do from home 🌿\n\n• Regional HR Business Partner – EMEA – Securitas\n• Strategic Account Executive, Defence - Nordics & Baltics – Axon\n• Global Head of Quality & Regulatory Affairs Oral Health – Orkla\n\n3 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#remotejobs #remotework #workfromhome #europejobs #havn"
+     },
+     "lang": "en"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Fjernjobber du kan ta hjemmefra 🌿 3 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #remotejobs #remotework #workfromhome #europejobs #havn",
+      "en": "Remote jobs you can do from home 🌿 3 open jobs right now. See them all and apply directly with the employer – link in bio. #remotejobs #remotework #workfromhome #europejobs #havn"
+     },
+     "lang": "en",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "theme": "intl",
@@ -310,36 +340,6 @@
      "captions": {
       "no": "Emne: 2 986 nye jobber denne uken – ukens utvalg fra Havn"
      }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "theme": "bergen",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Nye jobber i Bergen 🌿\n\n• Er du sulten på å tjene penger? – ABMARKETING AS (56 000 kr/mnd)\n• Vernepleier/sykepleier søkes til Stoltzen bosenter – Behandling, bo- og ressursveile…\n• Vizir søker: Kandidat innen Tech Strategy - IT strategirådg… – Vizir As\n• Miljøterapeut i 100% vikariat – avlastningsbolig med 7/14-t… – Aberia Omsorg & Assistanse AS\n• PhD position in Electrocatalysis and Bicarbonate Electrolys… – NORCE Research AS\n\n287 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
-      "en": "New jobs in Bergen 🌿\n\n• Er du sulten på å tjene penger? – ABMARKETING AS (56 000 kr/mo)\n• Vernepleier/sykepleier søkes til Stoltzen bosenter – Behandling, bo- og ressursveile…\n• Vizir søker: Kandidat innen Tech Strategy - IT strategirådg… – Vizir As\n• Miljøterapeut i 100% vikariat – avlastningsbolig med 7/14-t… – Aberia Omsorg & Assistanse AS\n• PhD position in Electrocatalysis and Bicarbonate Electrolys… – NORCE Research AS\n\n287 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
-     },
-     "lang": "no"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Nye jobber i Bergen 🌿 287 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
-      "en": "New jobs in Bergen 🌿 287 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
-     },
-     "lang": "no",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
     }
    ]
   }
