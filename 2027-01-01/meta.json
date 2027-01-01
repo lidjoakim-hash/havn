@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "theme": "oslo",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Nye jobber i Oslo 🌿\n\n• Er du min nye hverdagshelt? 11-åring på Mortensrud søker as… – Mio BPA (236 kr/t)\n• 4–5 erfarne dekkmontører / Tyre Fitters – vårsesong 2027, O… – Oljeskiftexpressen Kværnerbyen… (265 kr/t)\n• Helsefagarbeider – Hallagerbakken aktivitetssenter… (554 750–614 600 kr/år)\n• Pedagogiske leder – Kværnerdalen barnehage, Oslo ko… (623 400–782 700 kr/år)\n• Assistenter/ fagarbeider i Aktivitetsskolen – Skøyen skole Aktivitetsskole, O…\n\n1257 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn",
+        "en": "New jobs in Oslo 🌿\n\n• Er du min nye hverdagshelt? 11-åring på Mortensrud søker as… – Mio BPA (236 kr/h)\n• 4–5 erfarne dekkmontører / Tyre Fitters – vårsesong 2027, O… – Oljeskiftexpressen Kværnerbyen… (265 kr/h)\n• Helsefagarbeider – Hallagerbakken aktivitetssenter… (554 750–614 600 kr/yr)\n• Pedagogiske leder – Kværnerdalen barnehage, Oslo ko… (623 400–782 700 kr/yr)\n• Assistenter/ fagarbeider i Aktivitetsskolen – Skøyen skole Aktivitetsskole, O…\n\n1257 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Nye jobber i Oslo 🌿 1257 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
+        "en": "New jobs in Oslo 🌿 1257 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}

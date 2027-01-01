@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "theme": "pay",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Jobber der lønnen står i annonsen 🌿\n\n• Sykepleier / Vernepleier – Helse, arbeid og mestring - Psy… (50 000 kr/mnd)\n• 4–5 erfarne dekkmontører / Tyre Fitters – vårsesong 2027, O… – Oljeskiftexpressen Kværnerbyen… (265 kr/t)\n• Teknisk leder / bilmekaniker med fagbrev – Gravdal, Lofoten – Agj Autosenter Lofoten As (60 000 kr/mnd)\n• Fra politikk til gaming – Bli med på reisen som min nye ass… – Medvind Assistanse AS (236 kr/t)\n• Vi søker barnehagelærere og pedagogiske ledere til faste vi… – Barnehagesentralen AS (375 kr/t)\n\n288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#lønn #ledigstilling #jobb #norge #havn",
+        "en": "Jobs that show the pay 🌿\n\n• Sykepleier / Vernepleier – Helse, arbeid og mestring - Psy… (50 000 kr/mo)\n• 4–5 erfarne dekkmontører / Tyre Fitters – vårsesong 2027, O… – Oljeskiftexpressen Kværnerbyen… (265 kr/h)\n• Teknisk leder / bilmekaniker med fagbrev – Gravdal, Lofoten – Agj Autosenter Lofoten As (60 000 kr/mo)\n• Fra politikk til gaming – Bli med på reisen som min nye ass… – Medvind Assistanse AS (236 kr/h)\n• Vi søker barnehagelærere og pedagogiske ledere til faste vi… – Barnehagesentralen AS (375 kr/h)\n\n288 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#lønn #ledigstilling #jobb #norge #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Jobber der lønnen står i annonsen 🌿 288 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #lønn #ledigstilling #jobb #norge #havn",
+        "en": "Jobs that show the pay 🌿 288 open jobs right now. See them all and apply directly with the employer – link in bio. #lønn #ledigstilling #jobb #norge #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}

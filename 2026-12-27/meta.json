@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "theme": "bergen",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Nye jobber i Bergen 🌿\n\n• Fast 1x100% vernepleier/sykepleier ved Dagavdeling – MO-senteret Gyldenpris, Bergen… (555 000–660 500 kr/år)\n• Nyutdannet marinbiolog, Bergen – Sweco Norge\n• Brannkonstabel med maskinoffiser- kompetanse – Bergen brannvesen, Bergen kommu…\n• Geotekniker, Bergen – Sweco Norge\n• Carpenters - Bergen. Free accommodation and flight ticket – Lys Bemanning As\n\n292 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn",
+        "en": "New jobs in Bergen 🌿\n\n• Fast 1x100% vernepleier/sykepleier ved Dagavdeling – MO-senteret Gyldenpris, Bergen… (555 000–660 500 kr/yr)\n• Nyutdannet marinbiolog, Bergen – Sweco Norge\n• Brannkonstabel med maskinoffiser- kompetanse – Bergen brannvesen, Bergen kommu…\n• Geotekniker, Bergen – Sweco Norge\n• Carpenters - Bergen. Free accommodation and flight ticket – Lys Bemanning As\n\n292 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#bergen #jobbibergen #ledigstilling #jobb #havn"
+      },
+      "lang": "no"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Nye jobber i Bergen 🌿 292 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #bergen #jobbibergen #ledigstilling #jobb #havn",
+        "en": "New jobs in Bergen 🌿 292 open jobs right now. See them all and apply directly with the employer – link in bio. #bergen #jobbibergen #ledigstilling #jobb #havn"
+      },
+      "lang": "no",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}

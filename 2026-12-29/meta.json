@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "theme": "intl",
+  "items": [
+    {
+      "type": "post",
+      "label": "Instagram + Facebook post",
+      "time": "13:00",
+      "file": "post.jpg",
+      "captions": {
+        "no": "Jobber i Norge – norsk ikke påkrevd 🌿\n\n• Chef - ready to create memorable dining experiences in Narv… – Narvik Resort\n• We are seeking a Category Specialist! – Folk AS\n• Hotel Waiter- Gudvangen Fjordtell – Gudvangen Fjordtell\n• Chef at Vik Bakery by the fjord of Norway – Hereid As\n• Summer job by the fjord of Norway. – Vik Bakeri og Restaurant\n\n339 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#jobsinnorway #workinnorway #jobbinorge #havn",
+        "en": "Jobs in Norway – no Norwegian needed 🌿\n\n• Chef - ready to create memorable dining experiences in Narv… – Narvik Resort\n• We are seeking a Category Specialist! – Folk AS\n• Hotel Waiter- Gudvangen Fjordtell – Gudvangen Fjordtell\n• Chef at Vik Bakery by the fjord of Norway – Hereid As\n• Summer job by the fjord of Norway. – Vik Bakeri og Restaurant\n\n339 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#jobsinnorway #workinnorway #jobbinorge #havn"
+      },
+      "lang": "en"
+    },
+    {
+      "type": "video",
+      "label": "TikTok / Reels / Stories video",
+      "time": "19:00",
+      "file": "video.mp4",
+      "poster": "s1.jpg",
+      "captions": {
+        "no": "Jobber i Norge – norsk ikke påkrevd 🌿 339 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #jobsinnorway #workinnorway #jobbinorge #havn",
+        "en": "Jobs in Norway – no Norwegian needed 🌿 339 open jobs right now. See them all and apply directly with the employer – link in bio. #jobsinnorway #workinnorway #jobbinorge #havn"
+      },
+      "lang": "en",
+      "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+  ]
+}
