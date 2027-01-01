@@ -1,6 +1,36 @@
 {
- "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@514c14bd283037d2a4e2c9b8fc5d5b9d4a2fd349",
+ "cdn": "https://cdn.jsdelivr.net/gh/lidjoakim-hash/havn@a175c7ab590b8e593ef1f41fe1973f1c8ac0a4ac",
  "days": [
+  {
+   "date": "2027-01-01",
+   "theme": "oslo",
+   "items": [
+    {
+     "type": "post",
+     "label": "Instagram + Facebook post",
+     "time": "13:00",
+     "file": "post.jpg",
+     "captions": {
+      "no": "Nye jobber i Oslo 🌿\n\n• Er du min nye hverdagshelt? 11-åring på Mortensrud søker as… – Mio BPA (236 kr/t)\n• 4–5 erfarne dekkmontører / Tyre Fitters – vårsesong 2027, O… – Oljeskiftexpressen Kværnerbyen… (265 kr/t)\n• Helsefagarbeider – Hallagerbakken aktivitetssenter… (554 750–614 600 kr/år)\n• Pedagogiske leder – Kværnerdalen barnehage, Oslo ko… (623 400–782 700 kr/år)\n• Assistenter/ fagarbeider i Aktivitetsskolen – Skøyen skole Aktivitetsskole, O…\n\n1257 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn",
+      "en": "New jobs in Oslo 🌿\n\n• Er du min nye hverdagshelt? 11-åring på Mortensrud søker as… – Mio BPA (236 kr/h)\n• 4–5 erfarne dekkmontører / Tyre Fitters – vårsesong 2027, O… – Oljeskiftexpressen Kværnerbyen… (265 kr/h)\n• Helsefagarbeider – Hallagerbakken aktivitetssenter… (554 750–614 600 kr/yr)\n• Pedagogiske leder – Kværnerdalen barnehage, Oslo ko… (623 400–782 700 kr/yr)\n• Assistenter/ fagarbeider i Aktivitetsskolen – Skøyen skole Aktivitetsskole, O…\n\n1257 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#oslo #jobbioslo #ledigstilling #jobb #havn"
+     },
+     "lang": "no"
+    },
+    {
+     "type": "video",
+     "label": "TikTok / Reels / Stories video",
+     "time": "19:00",
+     "file": "video.mp4",
+     "poster": "s1.jpg",
+     "captions": {
+      "no": "Nye jobber i Oslo 🌿 1257 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #oslo #jobbioslo #ledigstilling #jobb #havn",
+      "en": "New jobs in Oslo 🌿 1257 open jobs right now. See them all and apply directly with the employer – link in bio. #oslo #jobbioslo #ledigstilling #jobb #havn"
+     },
+     "lang": "no",
+     "note": "Add a calm trending sound in TikTok/Instagram before posting."
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "theme": "pay",
@@ -286,36 +316,6 @@
      "captions": {
       "no": "Fjernjobber du kan ta hjemmefra 🌿 3 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #remotejobs #remotework #workfromhome #europejobs #havn",
       "en": "Remote jobs you can do from home 🌿 3 open jobs right now. See them all and apply directly with the employer – link in bio. #remotejobs #remotework #workfromhome #europejobs #havn"
-     },
-     "lang": "en",
-     "note": "Add a calm trending sound in TikTok/Instagram before posting."
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "theme": "intl",
-   "items": [
-    {
-     "type": "post",
-     "label": "Instagram + Facebook post",
-     "time": "13:00",
-     "file": "post.jpg",
-     "captions": {
-      "no": "Jobber i Norge – norsk ikke påkrevd 🌿\n\n• Barista by the fjord at Vik Bakery – Hereid As\n• Chef – Live Lofoten Hotel, Stamsund – Live Lofoten As\n• Hospitality Worker for Cruise Ship Turn Arounds in Tromsø – Arctic Guide Service As Avd Tro…\n• Sjefsaktuar – Fremtind\n• Front Office Service Manager – Radisson Blu Park Hotel, Oslo\n\n349 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio.\nHavn er alltid gratis for jobbsøkere.\n\n#jobsinnorway #workinnorway #jobbinorge #havn",
-      "en": "Jobs in Norway – no Norwegian needed 🌿\n\n• Barista by the fjord at Vik Bakery – Hereid As\n• Chef – Live Lofoten Hotel, Stamsund – Live Lofoten As\n• Hospitality Worker for Cruise Ship Turn Arounds in Tromsø – Arctic Guide Service As Avd Tro…\n• Sjefsaktuar – Fremtind\n• Front Office Service Manager – Radisson Blu Park Hotel, Oslo\n\n349 open jobs right now. See them all and apply directly with the employer – link in bio.\nHavn is always free for job seekers.\n\n#jobsinnorway #workinnorway #jobbinorge #havn"
-     },
-     "lang": "en"
-    },
-    {
-     "type": "video",
-     "label": "TikTok / Reels / Stories video",
-     "time": "19:00",
-     "file": "video.mp4",
-     "poster": "s1.jpg",
-     "captions": {
-      "no": "Jobber i Norge – norsk ikke påkrevd 🌿 349 ledige stillinger akkurat nå. Se alle og søk direkte hos arbeidsgiveren – lenke i bio. #jobsinnorway #workinnorway #jobbinorge #havn",
-      "en": "Jobs in Norway – no Norwegian needed 🌿 349 open jobs right now. See them all and apply directly with the employer – link in bio. #jobsinnorway #workinnorway #jobbinorge #havn"
      },
      "lang": "en",
      "note": "Add a calm trending sound in TikTok/Instagram before posting."
