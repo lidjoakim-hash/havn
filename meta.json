@@ -1,0 +1,36 @@
+{
+ "lastSync": 1798869685482,
+ "fullAt": 1798282266137,
+ "updated": "2027-01-02T06:01:28.816Z",
+ "count": 7673,
+ "duplicatesRemoved": 112,
+ "bySource": {
+  "nav": 7600,
+  "ats": 73
+ },
+ "new24h": 33,
+ "remote": 1,
+ "noExperience": 189,
+ "noExperienceRemote": 0,
+ "companies": 4637,
+ "countries": 1,
+ "flagged": 52,
+ "flaggedHidden": 4,
+ "files": [
+  "jobs-0.json",
+  "jobs-1.json",
+  "jobs-2.json"
+ ],
+ "raw": [
+  "raw-0.json",
+  "raw-1.json",
+  "raw-2.json",
+  "raw-3.json",
+  "raw-4.json",
+  "raw-5.json",
+  "raw-6.json",
+  "raw-7.json",
+  "raw-8.json",
+  "raw-9.json"
+ ]
+}
